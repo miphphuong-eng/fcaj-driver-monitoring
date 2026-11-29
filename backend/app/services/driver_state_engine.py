@@ -55,7 +55,7 @@ class DriverStateConfig:
     distraction_yaw_deg: float = 19.5
     distraction_pitch_abs_deg: float = 11.5
     distraction_duration_s: float = 3.00
-    distraction_pitch_duration_s: float = 0.55
+    distraction_pitch_duration_s: float = 3.00
 
     # FA-09: Grace duration to preserve active warning when hand covers mouth/face briefly.
     face_loss_grace_s: float = 1.50

@@ -1,3 +1,0 @@
-# Python runtime for FCAJ on Windows x64 with Python 3.11.
-# For tests and optional tools, use the separate files under requirements/.
--r requirements/core.txt

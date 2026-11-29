@@ -108,7 +108,7 @@ export default function RegisterForm({ onRegisterSuccess }) {
           <label htmlFor="register-email" className="auth-field__label">
             EMAIL ADDRESS <span className="auth-field__required">*</span>
           </label>
-          <span className="auth-field__hint">COGNITO RECOVERY</span>
+          <span className="auth-field__hint">GMAIL OTP RECOVERY</span>
         </div>
 
         <div className="auth-input-wrap">
@@ -205,7 +205,7 @@ export default function RegisterForm({ onRegisterSuccess }) {
           <span className="auth-form__cipher-dot" />
           <span>AES-256 Cipher</span>
         </span>
-        <span>AWS COGNITO SECURED</span>
+        <span>AWS CLOUD SECURED</span>
       </div>
     </form>
   );

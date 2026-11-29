@@ -422,9 +422,9 @@ async function inferWithBrowserMediaPipe(imageBlob) {
   } else if (wasmState.yawnDurationS >= 0.75) {
     state = "YAWNING_CANDIDATE";
     reasons.push("SUSTAINED_HIGH_MAR");
-  } else if (wasmState.yawDurationS >= 3.00 || wasmState.pitchDurationS >= 0.55) {
+  } else if (wasmState.yawDurationS >= 3.00 || wasmState.pitchDurationS >= 3.00) {
     state = "DISTRACTION_CANDIDATE";
-    reasons.push(wasmState.pitchDurationS >= 0.55 ? "HEAD_PITCH_DEVIATION_SUSTAINED" : "HEAD_TURN_SUSTAINED");
+    reasons.push(wasmState.pitchDurationS >= 3.00 ? "HEAD_PITCH_DEVIATION_SUSTAINED" : "HEAD_TURN_SUSTAINED");
   }
 
   // Log into active session summary

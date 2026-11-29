@@ -366,7 +366,7 @@ export default function LiveVideoFeed({
           !isMouthOpening &&
           Boolean(headPose?.pose_valid) &&
           absPitch >= 11.5 &&
-          pitchSeconds >= 0.50;
+          pitchSeconds >= 3.0;
         const isHeadLookingLeftRight =
           Boolean(headPose?.pose_valid) && absYaw >= 19.5 && yawSeconds >= 3.0;
 
@@ -412,13 +412,13 @@ export default function LiveVideoFeed({
             setActionMessage(`Voice Alert (Drowsiness): "Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!"`);
           }
         }
-        // 2. MAT TAP TRUNG (Chi kich hoat khi KHONG ngap: Trai/phai Yaw >= 19.5 deg giu >= 3.0s HOAC Len/xuong Pitch >= 11.5 deg khi mieng dong)
+        // 2. MAT TAP TRUNG (Chi kich hoat khi KHONG ngap: Trai/phai Yaw >= 19.5 deg giu >= 3.0s HOAC Len/xuong Pitch >= 11.5 deg giu >= 3.0s)
         // Phat distraction_vi.mp3: "Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước."
         else if (
           !isMouthOpening &&
           (driverState === "DISTRACTION_CANDIDATE" ||
             yawSeconds >= 3.0 ||
-            pitchSeconds >= 0.55 ||
+            pitchSeconds >= 3.0 ||
             isHeadLookingUpDown ||
             isHeadLookingLeftRight)
         ) {
