@@ -1,0 +1,6498 @@
+[
+  {
+    "id": "#EVT-17234",
+    "time": "21:21:07",
+    "timestamp": "2026-11-29T14:21:07.234Z",
+    "timeMs": 1795962067234,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.723102,
+      "mar": 0.133502,
+      "pitch": -2.5367,
+      "yaw": -46.7402
+    }
+  },
+  {
+    "id": "#EVT-10065",
+    "time": "21:21:00",
+    "timestamp": "2026-11-29T14:21:00.065Z",
+    "timeMs": 1795962060065,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.285965,
+      "mar": 0.057653,
+      "pitch": 20.3029,
+      "yaw": 3.467
+    }
+  },
+  {
+    "id": "#EVT-98601",
+    "time": "21:20:58",
+    "timestamp": "2026-11-29T14:20:58.601Z",
+    "timeMs": 1795962058601,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-92798",
+    "time": "21:20:52",
+    "timestamp": "2026-11-29T14:20:52.798Z",
+    "timeMs": 1795962052798,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.505802,
+      "mar": 0.187854,
+      "pitch": -13.9316,
+      "yaw": 59.7077
+    }
+  },
+  {
+    "id": "#EVT-78592",
+    "time": "21:20:38",
+    "timestamp": "2026-11-29T14:20:38.592Z",
+    "timeMs": 1795962038592,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-72147",
+    "time": "21:20:32",
+    "timestamp": "2026-11-29T14:20:32.147Z",
+    "timeMs": 1795962032147,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.320028,
+      "mar": 0.004259,
+      "pitch": -24.5322,
+      "yaw": -9.4111
+    }
+  },
+  {
+    "id": "#EVT-67392",
+    "time": "21:20:27",
+    "timestamp": "2026-11-29T14:20:27.392Z",
+    "timeMs": 1795962027392,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.389576,
+      "mar": 0.021165,
+      "pitch": 8.8937,
+      "yaw": 63.4339
+    }
+  },
+  {
+    "id": "#EVT-58819",
+    "time": "21:20:18",
+    "timestamp": "2026-11-29T14:20:18.819Z",
+    "timeMs": 1795962018819,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.287149,
+      "mar": 0.012724,
+      "pitch": 12.6941,
+      "yaw": -12.5886
+    }
+  },
+  {
+    "id": "#EVT-55698",
+    "time": "21:20:15",
+    "timestamp": "2026-11-29T14:20:15.698Z",
+    "timeMs": 1795962015698,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.047124,
+      "mar": 0.834326
+    }
+  },
+  {
+    "id": "#EVT-51588",
+    "time": "21:20:11",
+    "timestamp": "2026-11-29T14:20:11.588Z",
+    "timeMs": 1795962011588,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.21285,
+      "mar": 0.910045
+    }
+  },
+  {
+    "id": "#EVT-25614",
+    "time": "21:15:15",
+    "timestamp": "2026-11-29T14:15:15.614Z",
+    "timeMs": 1795961715614,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.340128,
+      "mar": 0.770216,
+      "pitch": -14.7985,
+      "yaw": -3.9964
+    }
+  },
+  {
+    "id": "#EVT-19361",
+    "time": "21:15:09",
+    "timestamp": "2026-11-29T14:15:09.361Z",
+    "timeMs": 1795961709361,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.050145,
+      "mar": 0.023434,
+      "pitch": -24.1058,
+      "yaw": 15.9606
+    }
+  },
+  {
+    "id": "#EVT-15300",
+    "time": "21:15:05",
+    "timestamp": "2026-11-29T14:15:05.300Z",
+    "timeMs": 1795961705300,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.057918,
+      "mar": 0.246372,
+      "pitch": -22.6579,
+      "yaw": 14.607
+    }
+  },
+  {
+    "id": "#EVT-11391",
+    "time": "21:15:01",
+    "timestamp": "2026-11-29T14:15:01.391Z",
+    "timeMs": 1795961701391,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.522543,
+      "mar": 0.550542,
+      "pitch": -34.9974,
+      "yaw": 17.6866
+    }
+  },
+  {
+    "id": "#EVT-97357",
+    "time": "21:14:57",
+    "timestamp": "2026-11-29T14:14:57.357Z",
+    "timeMs": 1795961697357,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.283527,
+      "mar": 1.046685,
+      "pitch": -21.5645,
+      "yaw": 18.0502
+    }
+  },
+  {
+    "id": "#EVT-93506",
+    "time": "21:14:53",
+    "timestamp": "2026-11-29T14:14:53.506Z",
+    "timeMs": 1795961693506,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.372402,
+      "mar": 0.737943,
+      "pitch": -10.3885,
+      "yaw": -27.614
+    }
+  },
+  {
+    "id": "#EVT-92786",
+    "time": "21:13:22",
+    "timestamp": "2026-11-29T14:13:22.786Z",
+    "timeMs": 1795961602786,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.111636,
+      "mar": 0.615381,
+      "pitch": -36.443,
+      "yaw": 11.0332
+    }
+  },
+  {
+    "id": "#EVT-88741",
+    "time": "21:13:18",
+    "timestamp": "2026-11-29T14:13:18.741Z",
+    "timeMs": 1795961598741,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.112345,
+      "mar": 0.754451,
+      "pitch": -13.8557,
+      "yaw": 13.2506
+    }
+  },
+  {
+    "id": "#EVT-84921",
+    "time": "21:13:14",
+    "timestamp": "2026-11-29T14:13:14.921Z",
+    "timeMs": 1795961594921,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.345234,
+      "mar": 0.029817,
+      "pitch": -12.657,
+      "yaw": -1.4684
+    }
+  },
+  {
+    "id": "#EVT-77063",
+    "time": "21:13:07",
+    "timestamp": "2026-11-29T14:13:07.063Z",
+    "timeMs": 1795961587063,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.253195,
+      "mar": 1.136461,
+      "pitch": -12.2598,
+      "yaw": 15.9186
+    }
+  },
+  {
+    "id": "#EVT-62624",
+    "time": "21:12:52",
+    "timestamp": "2026-11-29T14:12:52.624Z",
+    "timeMs": 1795961572624,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.074318,
+      "mar": 0.256985,
+      "pitch": -9.6045,
+      "yaw": 10.5927
+    }
+  },
+  {
+    "id": "#EVT-58085",
+    "time": "21:12:48",
+    "timestamp": "2026-11-29T14:12:48.085Z",
+    "timeMs": 1795961568085,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.34156,
+      "mar": 0.557745,
+      "pitch": -20.9306,
+      "yaw": 8.1566
+    }
+  },
+  {
+    "id": "#EVT-52477",
+    "time": "21:12:42",
+    "timestamp": "2026-11-29T14:12:42.477Z",
+    "timeMs": 1795961562477,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.025192,
+      "mar": 0.013444
+    }
+  },
+  {
+    "id": "#EVT-95432",
+    "time": "21:11:55",
+    "timestamp": "2026-11-29T14:11:55.432Z",
+    "timeMs": 1795961515432,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.38929,
+      "mar": 0.106289,
+      "pitch": 0.6897,
+      "yaw": -20.9477
+    }
+  },
+  {
+    "id": "#EVT-89542",
+    "time": "21:11:49",
+    "timestamp": "2026-11-29T14:11:49.542Z",
+    "timeMs": 1795961509542,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.5089,
+      "mar": 0.349458,
+      "pitch": -14.1926,
+      "yaw": -48.8167
+    }
+  },
+  {
+    "id": "#EVT-85083",
+    "time": "21:11:45",
+    "timestamp": "2026-11-29T14:11:45.083Z",
+    "timeMs": 1795961505083,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.095562,
+      "mar": 0.544612
+    }
+  },
+  {
+    "id": "#EVT-84079",
+    "time": "21:11:44",
+    "timestamp": "2026-11-29T14:11:44.079Z",
+    "timeMs": 1795961504079,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.051713,
+      "mar": 0.825029,
+      "pitch": -11.7437,
+      "yaw": 11.9232
+    }
+  },
+  {
+    "id": "#EVT-76774",
+    "time": "21:11:36",
+    "timestamp": "2026-11-29T14:11:36.774Z",
+    "timeMs": 1795961496774,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.012046,
+      "mar": 0.008191
+    }
+  },
+  {
+    "id": "#EVT-67873",
+    "time": "21:11:27",
+    "timestamp": "2026-11-29T14:11:27.873Z",
+    "timeMs": 1795961487873,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.022022,
+      "mar": 0.003981
+    }
+  },
+  {
+    "id": "#EVT-61301",
+    "time": "21:11:21",
+    "timestamp": "2026-11-29T14:11:21.301Z",
+    "timeMs": 1795961481301,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.302218,
+      "mar": 0.970319,
+      "pitch": -10.6979,
+      "yaw": 11.7739
+    }
+  },
+  {
+    "id": "#EVT-54669",
+    "time": "21:11:14",
+    "timestamp": "2026-11-29T14:11:14.669Z",
+    "timeMs": 1795961474669,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.329982,
+      "mar": 0.215327,
+      "pitch": -15.314,
+      "yaw": 7.3068
+    }
+  },
+  {
+    "id": "#EVT-97927",
+    "time": "21:08:57",
+    "timestamp": "2026-11-29T14:08:57.927Z",
+    "timeMs": 1795961337927,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.417296,
+      "mar": 0.018046,
+      "pitch": -10.6535,
+      "yaw": -32.5181
+    }
+  },
+  {
+    "id": "#EVT-63799",
+    "time": "21:06:53",
+    "timestamp": "2026-11-29T14:06:53.799Z",
+    "timeMs": 1795961213799,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.36029,
+      "mar": 0.02096,
+      "pitch": -10.2311,
+      "yaw": -14.8282
+    }
+  },
+  {
+    "id": "#EVT-57445",
+    "time": "21:06:47",
+    "timestamp": "2026-11-29T14:06:47.445Z",
+    "timeMs": 1795961207445,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.204852,
+      "mar": 0.12621,
+      "pitch": 9.6911,
+      "yaw": -18.7869
+    }
+  },
+  {
+    "id": "#EVT-53139",
+    "time": "21:06:43",
+    "timestamp": "2026-11-29T14:06:43.139Z",
+    "timeMs": 1795961203139,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.175036,
+      "mar": 0.150945,
+      "pitch": 10.7572,
+      "yaw": -18.722
+    }
+  },
+  {
+    "id": "#EVT-51477",
+    "time": "21:06:41",
+    "timestamp": "2026-11-29T14:06:41.477Z",
+    "timeMs": 1795961201477,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-49029",
+    "time": "21:06:39",
+    "timestamp": "2026-11-29T14:06:39.029Z",
+    "timeMs": 1795961199029,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0,
+      "pitch": null,
+      "yaw": null
+    }
+  },
+  {
+    "id": "#EVT-45074",
+    "time": "21:06:35",
+    "timestamp": "2026-11-29T14:06:35.074Z",
+    "timeMs": 1795961195074,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.355672,
+      "mar": 0.046494,
+      "pitch": -1.7809,
+      "yaw": -37.8458
+    }
+  },
+  {
+    "id": "#EVT-40765",
+    "time": "21:06:30",
+    "timestamp": "2026-11-29T14:06:30.765Z",
+    "timeMs": 1795961190765,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.265087,
+      "mar": 0.140054,
+      "pitch": 0.4842,
+      "yaw": 20.0146
+    }
+  },
+  {
+    "id": "#EVT-32745",
+    "time": "21:06:22",
+    "timestamp": "2026-11-29T14:06:22.745Z",
+    "timeMs": 1795961182745,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.359939,
+      "mar": 0.135315,
+      "pitch": 2.1625,
+      "yaw": -30.5054
+    }
+  },
+  {
+    "id": "#EVT-28886",
+    "time": "21:06:18",
+    "timestamp": "2026-11-29T14:06:18.886Z",
+    "timeMs": 1795961178886,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.588221,
+      "mar": 0.073468,
+      "pitch": -0.2783,
+      "yaw": -33.0295
+    }
+  },
+  {
+    "id": "#EVT-25084",
+    "time": "21:06:15",
+    "timestamp": "2026-11-29T14:06:15.084Z",
+    "timeMs": 1795961175084,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.331172,
+      "mar": 0.019469,
+      "pitch": -9.9488,
+      "yaw": -18.3546
+    }
+  },
+  {
+    "id": "#EVT-19117",
+    "time": "21:06:09",
+    "timestamp": "2026-11-29T14:06:09.117Z",
+    "timeMs": 1795961169117,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.019376,
+      "mar": 0.008883
+    }
+  },
+  {
+    "id": "#EVT-72842",
+    "time": "20:52:02",
+    "timestamp": "2026-11-29T13:52:02.842Z",
+    "timeMs": 1795960322842,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.419288,
+      "mar": 0.02155,
+      "pitch": -3.6097,
+      "yaw": -23.7474
+    }
+  },
+  {
+    "id": "#EVT-61724",
+    "time": "20:51:51",
+    "timestamp": "2026-11-29T13:51:51.724Z",
+    "timeMs": 1795960311724,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.297932,
+      "mar": 0.560629,
+      "pitch": -15.6633,
+      "yaw": -27.1067
+    }
+  },
+  {
+    "id": "#EVT-31377",
+    "time": "20:51:21",
+    "timestamp": "2026-11-29T13:51:21.377Z",
+    "timeMs": 1795960281377,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.1815,
+      "mar": 0.038045,
+      "pitch": -10.5313,
+      "yaw": -26.1618
+    }
+  },
+  {
+    "id": "#EVT-18730",
+    "time": "20:51:08",
+    "timestamp": "2026-11-29T13:51:08.730Z",
+    "timeMs": 1795960268730,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.296237,
+      "mar": 0.01848,
+      "pitch": -10.2559,
+      "yaw": -20.871
+    }
+  },
+  {
+    "id": "#EVT-12420",
+    "time": "20:51:02",
+    "timestamp": "2026-11-29T13:51:02.420Z",
+    "timeMs": 1795960262420,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.204124,
+      "mar": 0.018992,
+      "pitch": 10.3591,
+      "yaw": -12.5486
+    }
+  },
+  {
+    "id": "#EVT-86062",
+    "time": "20:50:46",
+    "timestamp": "2026-11-29T13:50:46.062Z",
+    "timeMs": 1795960246062,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.472728,
+      "mar": 0.190508,
+      "pitch": -13.0878,
+      "yaw": -41.7368
+    }
+  },
+  {
+    "id": "#EVT-81069",
+    "time": "20:50:41",
+    "timestamp": "2026-11-29T13:50:41.069Z",
+    "timeMs": 1795960241069,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.329773,
+      "mar": 0.259612,
+      "pitch": -16.6042,
+      "yaw": -29.8087
+    }
+  },
+  {
+    "id": "#EVT-76047",
+    "time": "20:50:36",
+    "timestamp": "2026-11-29T13:50:36.047Z",
+    "timeMs": 1795960236047,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.281763,
+      "mar": 0.292043,
+      "pitch": -11.6485,
+      "yaw": -25.9336
+    }
+  },
+  {
+    "id": "#EVT-69737",
+    "time": "20:50:29",
+    "timestamp": "2026-11-29T13:50:29.737Z",
+    "timeMs": 1795960229737,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.083883,
+      "mar": 0.074959,
+      "pitch": 18.1799,
+      "yaw": -10.3595
+    }
+  },
+  {
+    "id": "#EVT-65933",
+    "time": "20:50:25",
+    "timestamp": "2026-11-29T13:50:25.933Z",
+    "timeMs": 1795960225933,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.087466,
+      "mar": 0.060513,
+      "pitch": 10.9342,
+      "yaw": -19.0638
+    }
+  },
+  {
+    "id": "#EVT-60865",
+    "time": "20:50:20",
+    "timestamp": "2026-11-29T13:50:20.865Z",
+    "timeMs": 1795960220865,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.129998,
+      "mar": 0.056854,
+      "pitch": 10.8517,
+      "yaw": -17.0338
+    }
+  },
+  {
+    "id": "#EVT-46974",
+    "time": "20:50:06",
+    "timestamp": "2026-11-29T13:50:06.974Z",
+    "timeMs": 1795960206974,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.260104,
+      "mar": 0.078233,
+      "pitch": 11.9486,
+      "yaw": -14.7254
+    }
+  },
+  {
+    "id": "#EVT-41932",
+    "time": "20:50:01",
+    "timestamp": "2026-11-29T13:50:01.932Z",
+    "timeMs": 1795960201932,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.273564,
+      "mar": 0.018281,
+      "pitch": -27.7478,
+      "yaw": -15.4525
+    }
+  },
+  {
+    "id": "#EVT-36889",
+    "time": "20:49:56",
+    "timestamp": "2026-11-29T13:49:56.889Z",
+    "timeMs": 1795960196889,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.324304,
+      "mar": 0.070134,
+      "pitch": 11.7484,
+      "yaw": -20.621
+    }
+  },
+  {
+    "id": "#EVT-33073",
+    "time": "20:49:53",
+    "timestamp": "2026-11-29T13:49:53.073Z",
+    "timeMs": 1795960193073,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.046629,
+      "mar": 0.025757,
+      "pitch": 18.2921,
+      "yaw": 10.9271
+    }
+  },
+  {
+    "id": "#EVT-26765",
+    "time": "20:49:46",
+    "timestamp": "2026-11-29T13:49:46.765Z",
+    "timeMs": 1795960186765,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.128669,
+      "mar": 0.049305,
+      "pitch": 10.8046,
+      "yaw": -20.8759
+    }
+  },
+  {
+    "id": "#EVT-19181",
+    "time": "20:49:39",
+    "timestamp": "2026-11-29T13:49:39.181Z",
+    "timeMs": 1795960179181,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.100134,
+      "mar": 0.163381,
+      "pitch": 11.6154,
+      "yaw": -21.8711
+    }
+  },
+  {
+    "id": "#EVT-85283",
+    "time": "20:49:15",
+    "timestamp": "2026-11-29T13:49:15.283Z",
+    "timeMs": 1795960155283,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.432605,
+      "mar": 0.155897,
+      "pitch": 10.8608,
+      "yaw": -26.6295
+    }
+  },
+  {
+    "id": "#EVT-76490",
+    "time": "20:49:06",
+    "timestamp": "2026-11-29T13:49:06.490Z",
+    "timeMs": 1795960146490,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.313341,
+      "mar": 0.235588,
+      "pitch": -15.2551,
+      "yaw": -32.1606
+    }
+  },
+  {
+    "id": "#EVT-56361",
+    "time": "20:48:46",
+    "timestamp": "2026-11-29T13:48:46.361Z",
+    "timeMs": 1795960126361,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.335569,
+      "mar": 0.217547,
+      "pitch": 10.8242,
+      "yaw": -15.3545
+    }
+  },
+  {
+    "id": "#EVT-41228",
+    "time": "20:48:31",
+    "timestamp": "2026-11-29T13:48:31.228Z",
+    "timeMs": 1795960111228,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.271638,
+      "mar": 0.230943,
+      "pitch": 10.0864,
+      "yaw": -16.3941
+    }
+  },
+  {
+    "id": "#EVT-27327",
+    "time": "20:48:17",
+    "timestamp": "2026-11-29T13:48:17.327Z",
+    "timeMs": 1795960097327,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.379302,
+      "mar": 0.328003,
+      "pitch": -13.1814,
+      "yaw": -27.6665
+    }
+  },
+  {
+    "id": "#EVT-93333",
+    "time": "20:47:53",
+    "timestamp": "2026-11-29T13:47:53.333Z",
+    "timeMs": 1795960073333,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.185084,
+      "mar": 0.045098,
+      "pitch": 10.9787,
+      "yaw": -3.7598
+    }
+  },
+  {
+    "id": "#EVT-81894",
+    "time": "20:47:41",
+    "timestamp": "2026-11-29T13:47:41.894Z",
+    "timeMs": 1795960061894,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.334191,
+      "mar": 0.260438,
+      "pitch": -10.0211,
+      "yaw": -22.746
+    }
+  },
+  {
+    "id": "#EVT-70582",
+    "time": "20:47:30",
+    "timestamp": "2026-11-29T13:47:30.582Z",
+    "timeMs": 1795960050582,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.128097,
+      "mar": 0.199474,
+      "pitch": 19.3532,
+      "yaw": -16.1309
+    }
+  },
+  {
+    "id": "#EVT-65573",
+    "time": "20:47:25",
+    "timestamp": "2026-11-29T13:47:25.573Z",
+    "timeMs": 1795960045573,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.332674,
+      "mar": 0.311774,
+      "pitch": -20.3189,
+      "yaw": -31.3019
+    }
+  },
+  {
+    "id": "#EVT-60545",
+    "time": "20:47:20",
+    "timestamp": "2026-11-29T13:47:20.545Z",
+    "timeMs": 1795960040545,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.459505,
+      "mar": 0.103859,
+      "pitch": -17.4688,
+      "yaw": -36.7377
+    }
+  },
+  {
+    "id": "#EVT-56744",
+    "time": "20:47:16",
+    "timestamp": "2026-11-29T13:47:16.744Z",
+    "timeMs": 1795960036744,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.518504,
+      "mar": 0.052907,
+      "pitch": 10.916,
+      "yaw": -51.7686
+    }
+  },
+  {
+    "id": "#EVT-43006",
+    "time": "20:47:03",
+    "timestamp": "2026-11-29T13:47:03.006Z",
+    "timeMs": 1795960023006,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.364905,
+      "mar": 0.032468,
+      "pitch": 24.4546,
+      "yaw": 35.3564
+    }
+  },
+  {
+    "id": "#EVT-42520",
+    "time": "20:47:02",
+    "timestamp": "2026-11-29T13:47:02.520Z",
+    "timeMs": 1795960022520,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.219226,
+      "mar": 0.023886,
+      "pitch": 20.2034,
+      "yaw": -21.901
+    }
+  },
+  {
+    "id": "#EVT-38482",
+    "time": "20:46:58",
+    "timestamp": "2026-11-29T13:46:58.482Z",
+    "timeMs": 1795960018482,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.363205,
+      "mar": 0.927085,
+      "pitch": -12.0914,
+      "yaw": -8.793
+    }
+  },
+  {
+    "id": "#EVT-18766",
+    "time": "20:46:38",
+    "timestamp": "2026-11-29T13:46:38.766Z",
+    "timeMs": 1795959998766,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.024297,
+      "mar": 0.011295
+    }
+  },
+  {
+    "id": "#EVT-97269",
+    "time": "20:46:27",
+    "timestamp": "2026-11-29T13:46:27.269Z",
+    "timeMs": 1795959987269,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.457188,
+      "mar": 0.102044,
+      "pitch": 2.6574,
+      "yaw": -29.5627
+    }
+  },
+  {
+    "id": "#EVT-93402",
+    "time": "20:46:23",
+    "timestamp": "2026-11-29T13:46:23.402Z",
+    "timeMs": 1795959983402,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.428997,
+      "mar": 0.031704,
+      "pitch": 1.5509,
+      "yaw": -25.8195
+    }
+  },
+  {
+    "id": "#EVT-89346",
+    "time": "20:46:19",
+    "timestamp": "2026-11-29T13:46:19.346Z",
+    "timeMs": 1795959979346,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.374872,
+      "mar": 0.151264,
+      "pitch": -9.6026,
+      "yaw": -31.0175
+    }
+  },
+  {
+    "id": "#EVT-84743",
+    "time": "20:46:14",
+    "timestamp": "2026-11-29T13:46:14.743Z",
+    "timeMs": 1795959974743,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.81035,
+      "mar": 0.10116,
+      "pitch": -13.5936,
+      "yaw": -36.9423
+    }
+  },
+  {
+    "id": "#EVT-83503",
+    "time": "20:46:13",
+    "timestamp": "2026-11-29T13:46:13.503Z",
+    "timeMs": 1795959973503,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-70675",
+    "time": "20:46:00",
+    "timestamp": "2026-11-29T13:46:00.675Z",
+    "timeMs": 1795959960675,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.65124,
+      "mar": 0.054476,
+      "pitch": 0.0875,
+      "yaw": -38.8565
+    }
+  },
+  {
+    "id": "#EVT-66692",
+    "time": "20:45:56",
+    "timestamp": "2026-11-29T13:45:56.692Z",
+    "timeMs": 1795959956692,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.426768,
+      "mar": 0.114366,
+      "pitch": -2.411,
+      "yaw": -23.8967
+    }
+  },
+  {
+    "id": "#EVT-63738",
+    "time": "20:45:53",
+    "timestamp": "2026-11-29T13:45:53.738Z",
+    "timeMs": 1795959953738,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.024943,
+      "mar": 0.009132
+    }
+  },
+  {
+    "id": "#EVT-32172",
+    "time": "20:45:22",
+    "timestamp": "2026-11-29T13:45:22.172Z",
+    "timeMs": 1795959922172,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.244631,
+      "mar": 0.057856,
+      "pitch": 13.0607,
+      "yaw": -31.2535
+    }
+  },
+  {
+    "id": "#EVT-27135",
+    "time": "20:45:17",
+    "timestamp": "2026-11-29T13:45:17.135Z",
+    "timeMs": 1795959917135,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.206716,
+      "mar": 0.033697,
+      "pitch": 16.9835,
+      "yaw": -26.3566
+    }
+  },
+  {
+    "id": "#EVT-22094",
+    "time": "20:45:12",
+    "timestamp": "2026-11-29T13:45:12.094Z",
+    "timeMs": 1795959912094,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.130621,
+      "mar": 0.016311,
+      "pitch": 16.5137,
+      "yaw": -17.7949
+    }
+  },
+  {
+    "id": "#EVT-14538",
+    "time": "20:45:04",
+    "timestamp": "2026-11-29T13:45:04.538Z",
+    "timeMs": 1795959904538,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.100426,
+      "mar": 0.301522,
+      "pitch": 9.5977,
+      "yaw": -9.6763
+    }
+  },
+  {
+    "id": "#EVT-99488",
+    "time": "20:44:59",
+    "timestamp": "2026-11-29T13:44:59.488Z",
+    "timeMs": 1795959899488,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.131109,
+      "mar": 0.055849,
+      "pitch": 19.435,
+      "yaw": -23.6958
+    }
+  },
+  {
+    "id": "#EVT-91991",
+    "time": "20:44:51",
+    "timestamp": "2026-11-29T13:44:51.991Z",
+    "timeMs": 1795959891991,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.954689,
+      "mar": 0.450574,
+      "pitch": -11.3757,
+      "yaw": -38.3215
+    }
+  },
+  {
+    "id": "#EVT-59404",
+    "time": "20:44:19",
+    "timestamp": "2026-11-29T13:44:19.404Z",
+    "timeMs": 1795959859404,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.125547,
+      "mar": 0.133184,
+      "pitch": 25.2417,
+      "yaw": 9.4669
+    }
+  },
+  {
+    "id": "#EVT-53118",
+    "time": "20:44:13",
+    "timestamp": "2026-11-29T13:44:13.118Z",
+    "timeMs": 1795959853118,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.130729,
+      "mar": 0.078915,
+      "pitch": 11.8142,
+      "yaw": -7.354
+    }
+  },
+  {
+    "id": "#EVT-46922",
+    "time": "20:44:06",
+    "timestamp": "2026-11-29T13:44:06.922Z",
+    "timeMs": 1795959846922,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-39495",
+    "time": "20:43:59",
+    "timestamp": "2026-11-29T13:43:59.495Z",
+    "timeMs": 1795959839495,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.103884,
+      "mar": 0.074711,
+      "pitch": 12.2021,
+      "yaw": -5.2585
+    }
+  },
+  {
+    "id": "#EVT-26930",
+    "time": "20:43:46",
+    "timestamp": "2026-11-29T13:43:46.930Z",
+    "timeMs": 1795959826930,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0,
+      "pitch": null,
+      "yaw": null
+    }
+  },
+  {
+    "id": "#EVT-22300",
+    "time": "20:43:42",
+    "timestamp": "2026-11-29T13:43:42.300Z",
+    "timeMs": 1795959822300,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.443661,
+      "mar": 0.046172,
+      "pitch": -9.7505,
+      "yaw": -35.3987
+    }
+  },
+  {
+    "id": "#EVT-18258",
+    "time": "20:43:38",
+    "timestamp": "2026-11-29T13:43:38.258Z",
+    "timeMs": 1795959818258,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.177591,
+      "mar": 0.025202,
+      "pitch": 12.1825,
+      "yaw": -22.2802
+    }
+  },
+  {
+    "id": "#EVT-99684",
+    "time": "20:43:29",
+    "timestamp": "2026-11-29T13:43:29.684Z",
+    "timeMs": 1795959809684,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.026191,
+      "mar": 0.028255
+    }
+  },
+  {
+    "id": "#EVT-91471",
+    "time": "20:37:21",
+    "timestamp": "2026-11-29T13:37:21.471Z",
+    "timeMs": 1795959441471,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.234491,
+      "mar": 0.017986,
+      "pitch": 10.4822,
+      "yaw": -7.9758
+    }
+  },
+  {
+    "id": "#EVT-84716",
+    "time": "20:37:14",
+    "timestamp": "2026-11-29T13:37:14.716Z",
+    "timeMs": 1795959434716,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.018151,
+      "mar": 0.013748
+    }
+  },
+  {
+    "id": "#EVT-53961",
+    "time": "20:35:13",
+    "timestamp": "2026-11-29T13:35:13.961Z",
+    "timeMs": 1795959313961,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.203558,
+      "mar": 0.355938
+    }
+  },
+  {
+    "id": "#EVT-49877",
+    "time": "20:35:09",
+    "timestamp": "2026-11-29T13:35:09.877Z",
+    "timeMs": 1795959309877,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.113748,
+      "mar": 0.038236
+    }
+  },
+  {
+    "id": "#EVT-45824",
+    "time": "20:35:05",
+    "timestamp": "2026-11-29T13:35:05.824Z",
+    "timeMs": 1795959305824,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.132176,
+      "mar": 0.014134
+    }
+  },
+  {
+    "id": "#EVT-41616",
+    "time": "20:35:01",
+    "timestamp": "2026-11-29T13:35:01.616Z",
+    "timeMs": 1795959301616,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.010898,
+      "mar": 0.016177
+    }
+  },
+  {
+    "id": "#EVT-35963",
+    "time": "20:34:55",
+    "timestamp": "2026-11-29T13:34:55.963Z",
+    "timeMs": 1795959295963,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.142465,
+      "mar": 0.009987
+    }
+  },
+  {
+    "id": "#EVT-34942",
+    "time": "20:34:54",
+    "timestamp": "2026-11-29T13:34:54.942Z",
+    "timeMs": 1795959294942,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.05096,
+      "mar": 0.00404,
+      "pitch": 24.655,
+      "yaw": 12.1378
+    }
+  },
+  {
+    "id": "#EVT-30934",
+    "time": "20:34:50",
+    "timestamp": "2026-11-29T13:34:50.934Z",
+    "timeMs": 1795959290934,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.325148,
+      "mar": 0.027117,
+      "pitch": -18.2219,
+      "yaw": 11.6592
+    }
+  },
+  {
+    "id": "#EVT-26580",
+    "time": "20:34:46",
+    "timestamp": "2026-11-29T13:34:46.580Z",
+    "timeMs": 1795959286580,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.389563,
+      "mar": 0.024263,
+      "pitch": -8.4705,
+      "yaw": -50.2774
+    }
+  },
+  {
+    "id": "#EVT-14294",
+    "time": "20:34:34",
+    "timestamp": "2026-11-29T13:34:34.294Z",
+    "timeMs": 1795959274294,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.264431,
+      "mar": 0.055008,
+      "pitch": -5.7844,
+      "yaw": 53.4873
+    }
+  },
+  {
+    "id": "#EVT-76002",
+    "time": "20:34:06",
+    "timestamp": "2026-11-29T13:34:06.002Z",
+    "timeMs": 1795959246002,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.301809,
+      "mar": 0.013061
+    }
+  },
+  {
+    "id": "#EVT-71960",
+    "time": "20:34:01",
+    "timestamp": "2026-11-29T13:34:01.960Z",
+    "timeMs": 1795959241960,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.323932,
+      "mar": 0.015165
+    }
+  },
+  {
+    "id": "#EVT-67959",
+    "time": "20:33:57",
+    "timestamp": "2026-11-29T13:33:57.959Z",
+    "timeMs": 1795959237959,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.317384,
+      "mar": 0.009065
+    }
+  },
+  {
+    "id": "#EVT-63740",
+    "time": "20:33:53",
+    "timestamp": "2026-11-29T13:33:53.740Z",
+    "timeMs": 1795959233740,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.240435,
+      "mar": 0.084183
+    }
+  },
+  {
+    "id": "#EVT-59707",
+    "time": "20:33:49",
+    "timestamp": "2026-11-29T13:33:49.707Z",
+    "timeMs": 1795959229707,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.211984,
+      "mar": 0.06106
+    }
+  },
+  {
+    "id": "#EVT-55648",
+    "time": "20:33:45",
+    "timestamp": "2026-11-29T13:33:45.648Z",
+    "timeMs": 1795959225648,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.212399,
+      "mar": 0.011404
+    }
+  },
+  {
+    "id": "#EVT-51543",
+    "time": "20:33:41",
+    "timestamp": "2026-11-29T13:33:41.543Z",
+    "timeMs": 1795959221543,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.046155,
+      "mar": 0.564322
+    }
+  },
+  {
+    "id": "#EVT-47500",
+    "time": "20:33:37",
+    "timestamp": "2026-11-29T13:33:37.500Z",
+    "timeMs": 1795959217500,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.02382,
+      "mar": 0.011496
+    }
+  },
+  {
+    "id": "#EVT-43452",
+    "time": "20:33:33",
+    "timestamp": "2026-11-29T13:33:33.452Z",
+    "timeMs": 1795959213452,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Cảnh báo! Bạn đang buồn ngủ, hãy tỉnh táo ngay!",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.010026,
+      "mar": 0.011456
+    }
+  },
+  {
+    "id": "#EVT-39647",
+    "time": "20:33:29",
+    "timestamp": "2026-11-29T13:33:29.647Z",
+    "timeMs": 1795959209647,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.295175,
+      "mar": 1.013036,
+      "pitch": -9.9026,
+      "yaw": 17.0545
+    }
+  },
+  {
+    "id": "#EVT-35111",
+    "time": "20:33:25",
+    "timestamp": "2026-11-29T13:33:25.111Z",
+    "timeMs": 1795959205111,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung, vui lòng nhìn thẳng phía trước.",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.185361,
+      "mar": 0.790807,
+      "pitch": -17.0773,
+      "yaw": 15.675
+    }
+  },
+  {
+    "id": "#EVT-13110",
+    "time": "20:28:33",
+    "timestamp": "2026-11-29T13:28:33.110Z",
+    "timeMs": 1795958913110,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.382069,
+      "mar": 0.133623
+    }
+  },
+  {
+    "id": "#EVT-99778",
+    "time": "20:28:29",
+    "timestamp": "2026-11-29T13:28:29.778Z",
+    "timeMs": 1795958909778,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.073226,
+      "mar": 0.019075,
+      "pitch": 9.895,
+      "yaw": 7.5578
+    }
+  },
+  {
+    "id": "#EVT-99023",
+    "time": "20:28:29",
+    "timestamp": "2026-11-29T13:28:29.023Z",
+    "timeMs": 1795958909023,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.202886,
+      "mar": 0.039939
+    }
+  },
+  {
+    "id": "#EVT-90840",
+    "time": "20:28:20",
+    "timestamp": "2026-11-29T13:28:20.840Z",
+    "timeMs": 1795958900840,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.022486,
+      "mar": 0.009631
+    }
+  },
+  {
+    "id": "#EVT-87509",
+    "time": "20:28:17",
+    "timestamp": "2026-11-29T13:28:17.509Z",
+    "timeMs": 1795958897509,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.334093,
+      "mar": 0.011034
+    }
+  },
+  {
+    "id": "#EVT-83371",
+    "time": "20:28:13",
+    "timestamp": "2026-11-29T13:28:13.371Z",
+    "timeMs": 1795958893371,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.135305,
+      "mar": 0.50821,
+      "pitch": -24.5354,
+      "yaw": -7.3434
+    }
+  },
+  {
+    "id": "#EVT-80770",
+    "time": "20:28:10",
+    "timestamp": "2026-11-29T13:28:10.770Z",
+    "timeMs": 1795958890770,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.305776,
+      "mar": 0.161618
+    }
+  },
+  {
+    "id": "#EVT-78985",
+    "time": "20:28:08",
+    "timestamp": "2026-11-29T13:28:08.985Z",
+    "timeMs": 1795958888985,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.343406,
+      "mar": 0.118398,
+      "pitch": -30.9757,
+      "yaw": 32.0872
+    }
+  },
+  {
+    "id": "#EVT-74836",
+    "time": "20:28:04",
+    "timestamp": "2026-11-29T13:28:04.836Z",
+    "timeMs": 1795958884836,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.209591,
+      "mar": 0.076087
+    }
+  },
+  {
+    "id": "#EVT-70779",
+    "time": "20:28:00",
+    "timestamp": "2026-11-29T13:28:00.779Z",
+    "timeMs": 1795958880779,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.284221,
+      "mar": 0.008365
+    }
+  },
+  {
+    "id": "#EVT-66636",
+    "time": "20:27:56",
+    "timestamp": "2026-11-29T13:27:56.636Z",
+    "timeMs": 1795958876636,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.130363,
+      "mar": 0.008784
+    }
+  },
+  {
+    "id": "#EVT-63552",
+    "time": "20:27:53",
+    "timestamp": "2026-11-29T13:27:53.552Z",
+    "timeMs": 1795958873552,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.25852,
+      "mar": 0.011344,
+      "pitch": 19.3189,
+      "yaw": -1.766
+    }
+  },
+  {
+    "id": "#EVT-56022",
+    "time": "20:27:46",
+    "timestamp": "2026-11-29T13:27:46.022Z",
+    "timeMs": 1795958866022,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.450267,
+      "mar": 0.158499,
+      "pitch": -8.1762,
+      "yaw": -44.9935
+    }
+  },
+  {
+    "id": "#EVT-50515",
+    "time": "20:27:40",
+    "timestamp": "2026-11-29T13:27:40.515Z",
+    "timeMs": 1795958860515,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.142515,
+      "mar": 0.074743,
+      "pitch": -48.9398,
+      "yaw": 3.8664
+    }
+  },
+  {
+    "id": "#EVT-49083",
+    "time": "20:27:39",
+    "timestamp": "2026-11-29T13:27:39.083Z",
+    "timeMs": 1795958859083,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.213054,
+      "mar": 0.001934
+    }
+  },
+  {
+    "id": "#EVT-44994",
+    "time": "20:27:34",
+    "timestamp": "2026-11-29T13:27:34.994Z",
+    "timeMs": 1795958854994,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.034828,
+      "mar": 0.006713
+    }
+  },
+  {
+    "id": "#EVT-40881",
+    "time": "20:27:30",
+    "timestamp": "2026-11-29T13:27:30.881Z",
+    "timeMs": 1795958850881,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.012799,
+      "mar": 0.01507
+    }
+  },
+  {
+    "id": "#EVT-37263",
+    "time": "20:27:27",
+    "timestamp": "2026-11-29T13:27:27.263Z",
+    "timeMs": 1795958847263,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.157127,
+      "mar": 0.860159,
+      "pitch": -27.7171,
+      "yaw": 13.4567
+    }
+  },
+  {
+    "id": "#EVT-36128",
+    "time": "20:27:26",
+    "timestamp": "2026-11-29T13:27:26.128Z",
+    "timeMs": 1795958846128,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.043033,
+      "mar": 0.016013
+    }
+  },
+  {
+    "id": "#EVT-34838",
+    "time": "20:27:24",
+    "timestamp": "2026-11-29T13:27:24.838Z",
+    "timeMs": 1795958844838,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.187836,
+      "mar": 1.114736
+    }
+  },
+  {
+    "id": "#EVT-32077",
+    "time": "20:27:22",
+    "timestamp": "2026-11-29T13:27:22.077Z",
+    "timeMs": 1795958842077,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.083734,
+      "mar": 0.860604,
+      "pitch": -27.5033,
+      "yaw": 14.6732
+    }
+  },
+  {
+    "id": "#EVT-30323",
+    "time": "20:27:20",
+    "timestamp": "2026-11-29T13:27:20.323Z",
+    "timeMs": 1795958840323,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-27037",
+    "time": "20:27:17",
+    "timestamp": "2026-11-29T13:27:17.037Z",
+    "timeMs": 1795958837037,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.107343,
+      "mar": 0.040957,
+      "pitch": 9.8614,
+      "yaw": 9.7988
+    }
+  },
+  {
+    "id": "#EVT-21611",
+    "time": "20:27:11",
+    "timestamp": "2026-11-29T13:27:11.611Z",
+    "timeMs": 1795958831611,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.149492,
+      "mar": 0.01098,
+      "pitch": 10.4077,
+      "yaw": 4.1188
+    }
+  },
+  {
+    "id": "#EVT-23411",
+    "time": "20:24:13",
+    "timestamp": "2026-11-29T13:24:13.411Z",
+    "timeMs": 1795958653411,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.359499,
+      "mar": 0.049727
+    }
+  },
+  {
+    "id": "#EVT-16720",
+    "time": "20:24:06",
+    "timestamp": "2026-11-29T13:24:06.720Z",
+    "timeMs": 1795958646720,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.414373,
+      "mar": 0.165793
+    }
+  },
+  {
+    "id": "#EVT-13418",
+    "time": "20:24:03",
+    "timestamp": "2026-11-29T13:24:03.418Z",
+    "timeMs": 1795958643418,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.284713,
+      "mar": 0.879967
+    }
+  },
+  {
+    "id": "#EVT-99349",
+    "time": "20:23:59",
+    "timestamp": "2026-11-29T13:23:59.349Z",
+    "timeMs": 1795958639349,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.023805,
+      "mar": 0.210677
+    }
+  },
+  {
+    "id": "#EVT-95506",
+    "time": "20:23:55",
+    "timestamp": "2026-11-29T13:23:55.506Z",
+    "timeMs": 1795958635506,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.390264,
+      "mar": 0.009948
+    }
+  },
+  {
+    "id": "#EVT-88912",
+    "time": "20:23:48",
+    "timestamp": "2026-11-29T13:23:48.912Z",
+    "timeMs": 1795958628912,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.494055,
+      "mar": 0.02075
+    }
+  },
+  {
+    "id": "#EVT-82199",
+    "time": "20:23:42",
+    "timestamp": "2026-11-29T13:23:42.199Z",
+    "timeMs": 1795958622199,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.919126,
+      "mar": 0.168049
+    }
+  },
+  {
+    "id": "#EVT-75646",
+    "time": "20:23:35",
+    "timestamp": "2026-11-29T13:23:35.646Z",
+    "timeMs": 1795958615646,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.160742,
+      "mar": 0.010037
+    }
+  },
+  {
+    "id": "#EVT-69118",
+    "time": "20:23:29",
+    "timestamp": "2026-11-29T13:23:29.118Z",
+    "timeMs": 1795958609118,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.431948,
+      "mar": 0.131099
+    }
+  },
+  {
+    "id": "#EVT-62577",
+    "time": "20:23:22",
+    "timestamp": "2026-11-29T13:23:22.577Z",
+    "timeMs": 1795958602577,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.291895,
+      "mar": 1.470329
+    }
+  },
+  {
+    "id": "#EVT-62323",
+    "time": "20:23:22",
+    "timestamp": "2026-11-29T13:23:22.323Z",
+    "timeMs": 1795958602323,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "Voice Alert: Bạn đang mất tập trung",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.288608,
+      "mar": 1.320555,
+      "pitch": -30.9714,
+      "yaw": 5.8768
+    }
+  },
+  {
+    "id": "#EVT-57877",
+    "time": "20:23:17",
+    "timestamp": "2026-11-29T13:23:17.877Z",
+    "timeMs": 1795958597877,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-50315",
+    "time": "20:23:10",
+    "timestamp": "2026-11-29T13:23:10.315Z",
+    "timeMs": 1795958590315,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-45573",
+    "time": "20:23:05",
+    "timestamp": "2026-11-29T13:23:05.573Z",
+    "timeMs": 1795958585573,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-41362",
+    "time": "20:23:01",
+    "timestamp": "2026-11-29T13:23:01.362Z",
+    "timeMs": 1795958581362,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.153996,
+      "mar": 0.032707
+    }
+  },
+  {
+    "id": "#EVT-37274",
+    "time": "20:22:57",
+    "timestamp": "2026-11-29T13:22:57.274Z",
+    "timeMs": 1795958577274,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.00858,
+      "mar": 0.012655
+    }
+  },
+  {
+    "id": "#EVT-33252",
+    "time": "20:22:53",
+    "timestamp": "2026-11-29T13:22:53.252Z",
+    "timeMs": 1795958573252,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.018303,
+      "mar": 0.009965
+    }
+  },
+  {
+    "id": "#EVT-54549",
+    "time": "20:20:14",
+    "timestamp": "2026-11-29T13:20:14.549Z",
+    "timeMs": 1795958414549,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.233159,
+      "mar": 0.0282
+    }
+  },
+  {
+    "id": "#EVT-47982",
+    "time": "20:20:07",
+    "timestamp": "2026-11-29T13:20:07.982Z",
+    "timeMs": 1795958407982,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.347727,
+      "mar": 0.878752
+    }
+  },
+  {
+    "id": "#EVT-20765",
+    "time": "20:19:40",
+    "timestamp": "2026-11-29T13:19:40.765Z",
+    "timeMs": 1795958380765,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.581406,
+      "mar": 0.088127
+    }
+  },
+  {
+    "id": "#EVT-15838",
+    "time": "20:19:35",
+    "timestamp": "2026-11-29T13:19:35.838Z",
+    "timeMs": 1795958375838,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.017541,
+      "mar": 0.009535
+    }
+  },
+  {
+    "id": "#EVT-14128",
+    "time": "20:19:34",
+    "timestamp": "2026-11-29T13:19:34.128Z",
+    "timeMs": 1795958374128,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.209529,
+      "mar": 0.10825
+    }
+  },
+  {
+    "id": "#EVT-97497",
+    "time": "20:19:27",
+    "timestamp": "2026-11-29T13:19:27.497Z",
+    "timeMs": 1795958367497,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.321317,
+      "mar": 0.916564
+    }
+  },
+  {
+    "id": "#EVT-95289",
+    "time": "20:19:25",
+    "timestamp": "2026-11-29T13:19:25.289Z",
+    "timeMs": 1795958365289,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.911269,
+      "mar": 0.504764
+    }
+  },
+  {
+    "id": "#EVT-91113",
+    "time": "20:19:21",
+    "timestamp": "2026-11-29T13:19:21.113Z",
+    "timeMs": 1795958361113,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.727511,
+      "mar": 0.195522
+    }
+  },
+  {
+    "id": "#EVT-86892",
+    "time": "20:19:16",
+    "timestamp": "2026-11-29T13:19:16.892Z",
+    "timeMs": 1795958356892,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.209237,
+      "mar": 1.19222
+    }
+  },
+  {
+    "id": "#EVT-82854",
+    "time": "20:19:12",
+    "timestamp": "2026-11-29T13:19:12.854Z",
+    "timeMs": 1795958352854,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.493424,
+      "mar": 0.187375
+    }
+  },
+  {
+    "id": "#EVT-78787",
+    "time": "20:19:08",
+    "timestamp": "2026-11-29T13:19:08.787Z",
+    "timeMs": 1795958348787,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.36887,
+      "mar": 0.942014
+    }
+  },
+  {
+    "id": "#EVT-77783",
+    "time": "20:19:07",
+    "timestamp": "2026-11-29T13:19:07.783Z",
+    "timeMs": 1795958347783,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Voice Reminder: Bạn đang ngáp",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.341744,
+      "mar": 0.97876
+    }
+  },
+  {
+    "id": "#EVT-74524",
+    "time": "20:19:04",
+    "timestamp": "2026-11-29T13:19:04.524Z",
+    "timeMs": 1795958344524,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Voice Alert: Bạn đang buồn ngủ",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.022422,
+      "mar": 0.011398
+    }
+  },
+  {
+    "id": "#EVT-41760",
+    "time": "20:06:31",
+    "timestamp": "2026-11-29T13:06:31.760Z",
+    "timeMs": 1795957591760,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-31224",
+    "time": "20:06:21",
+    "timestamp": "2026-11-29T13:06:21.224Z",
+    "timeMs": 1795957581224,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.553614,
+      "mar": 0.438049,
+      "pitch": 8.1054,
+      "yaw": -29.2692
+    }
+  },
+  {
+    "id": "#EVT-24136",
+    "time": "20:06:14",
+    "timestamp": "2026-11-29T13:06:14.136Z",
+    "timeMs": 1795957574136,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.28796,
+      "mar": 0.303344,
+      "pitch": -11.2616,
+      "yaw": -28.4268
+    }
+  },
+  {
+    "id": "#EVT-16630",
+    "time": "20:06:06",
+    "timestamp": "2026-11-29T13:06:06.630Z",
+    "timeMs": 1795957566630,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.733418,
+      "mar": 0.014244,
+      "pitch": -3.9441,
+      "yaw": -35.0629
+    }
+  },
+  {
+    "id": "#EVT-12937",
+    "time": "20:06:02",
+    "timestamp": "2026-11-29T13:06:02.937Z",
+    "timeMs": 1795957562937,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.560088,
+      "mar": 0.08134,
+      "pitch": -6.2479,
+      "yaw": -32.4372
+    }
+  },
+  {
+    "id": "#EVT-83696",
+    "time": "20:05:43",
+    "timestamp": "2026-11-29T13:05:43.696Z",
+    "timeMs": 1795957543696,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-72455",
+    "time": "20:05:32",
+    "timestamp": "2026-11-29T13:05:32.455Z",
+    "timeMs": 1795957532455,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.3536,
+      "mar": 0.467696
+    }
+  },
+  {
+    "id": "#EVT-68473",
+    "time": "20:05:28",
+    "timestamp": "2026-11-29T13:05:28.473Z",
+    "timeMs": 1795957528473,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.236278,
+      "mar": 0.286881
+    }
+  },
+  {
+    "id": "#EVT-66887",
+    "time": "20:05:26",
+    "timestamp": "2026-11-29T13:05:26.887Z",
+    "timeMs": 1795957526887,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.304363,
+      "mar": 0.253116
+    }
+  },
+  {
+    "id": "#EVT-61165",
+    "time": "20:05:21",
+    "timestamp": "2026-11-29T13:05:21.165Z",
+    "timeMs": 1795957521165,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.14582,
+      "mar": 0.017755
+    }
+  },
+  {
+    "id": "#EVT-55585",
+    "time": "20:05:15",
+    "timestamp": "2026-11-29T13:05:15.585Z",
+    "timeMs": 1795957515585,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.074976,
+      "mar": 0.068326
+    }
+  },
+  {
+    "id": "#EVT-50058",
+    "time": "20:05:10",
+    "timestamp": "2026-11-29T13:05:10.058Z",
+    "timeMs": 1795957510058,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.316541,
+      "mar": 0.031563
+    }
+  },
+  {
+    "id": "#EVT-44478",
+    "time": "20:05:04",
+    "timestamp": "2026-11-29T13:05:04.478Z",
+    "timeMs": 1795957504478,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.277145,
+      "mar": 0.863216
+    }
+  },
+  {
+    "id": "#EVT-44227",
+    "time": "20:05:04",
+    "timestamp": "2026-11-29T13:05:04.227Z",
+    "timeMs": 1795957504227,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.172037,
+      "mar": 1.07642
+    }
+  },
+  {
+    "id": "#EVT-38493",
+    "time": "20:04:58",
+    "timestamp": "2026-11-29T13:04:58.493Z",
+    "timeMs": 1795957498493,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.375288,
+      "mar": 0.009878
+    }
+  },
+  {
+    "id": "#EVT-37733",
+    "time": "20:04:57",
+    "timestamp": "2026-11-29T13:04:57.733Z",
+    "timeMs": 1795957497733,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.252085,
+      "mar": 0.021848
+    }
+  },
+  {
+    "id": "#EVT-34101",
+    "time": "20:04:54",
+    "timestamp": "2026-11-29T13:04:54.101Z",
+    "timeMs": 1795957494101,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.09644,
+      "mar": 1.007185
+    }
+  },
+  {
+    "id": "#EVT-32771",
+    "time": "20:04:52",
+    "timestamp": "2026-11-29T13:04:52.771Z",
+    "timeMs": 1795957492771,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.211682,
+      "mar": 0.417862
+    }
+  },
+  {
+    "id": "#EVT-27084",
+    "time": "20:04:47",
+    "timestamp": "2026-11-29T13:04:47.084Z",
+    "timeMs": 1795957487084,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.288595,
+      "mar": 0.913945
+    }
+  },
+  {
+    "id": "#EVT-25817",
+    "time": "20:04:45",
+    "timestamp": "2026-11-29T13:04:45.817Z",
+    "timeMs": 1795957485817,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.219604,
+      "mar": 0.610828,
+      "pitch": -25.3401,
+      "yaw": -26.0711
+    }
+  },
+  {
+    "id": "#EVT-22313",
+    "time": "20:04:42",
+    "timestamp": "2026-11-29T13:04:42.313Z",
+    "timeMs": 1795957482313,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.175769,
+      "mar": 0.004162,
+      "pitch": 36.6044,
+      "yaw": 0.6245
+    }
+  },
+  {
+    "id": "#EVT-21804",
+    "time": "20:04:41",
+    "timestamp": "2026-11-29T13:04:41.804Z",
+    "timeMs": 1795957481804,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.115399,
+      "mar": 0.003659
+    }
+  },
+  {
+    "id": "#EVT-11487",
+    "time": "20:04:31",
+    "timestamp": "2026-11-29T13:04:31.487Z",
+    "timeMs": 1795957471487,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.014471,
+      "mar": 0.009873
+    }
+  },
+  {
+    "id": "#EVT-97883",
+    "time": "20:04:27",
+    "timestamp": "2026-11-29T13:04:27.883Z",
+    "timeMs": 1795957467883,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.012788,
+      "mar": 0.0132
+    }
+  },
+  {
+    "id": "#EVT-96080",
+    "time": "20:04:26",
+    "timestamp": "2026-11-29T13:04:26.080Z",
+    "timeMs": 1795957466080,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.248117,
+      "mar": 0.009719
+    }
+  },
+  {
+    "id": "#EVT-90476",
+    "time": "20:04:20",
+    "timestamp": "2026-11-29T13:04:20.476Z",
+    "timeMs": 1795957460476,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Low",
+    "edgeIntervention": "Gentle Yawn Reminder (660Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.245293,
+      "mar": 0.572633
+    }
+  },
+  {
+    "id": "#EVT-77394",
+    "time": "20:04:07",
+    "timestamp": "2026-11-29T13:04:07.394Z",
+    "timeMs": 1795957447394,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-13495",
+    "time": "00:37:33",
+    "timestamp": "2026-11-28T17:37:33.495Z",
+    "timeMs": 1795887453495,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.273986,
+      "mar": 0.309024,
+      "pitch": 5.986,
+      "yaw": -23.1622
+    }
+  },
+  {
+    "id": "#EVT-99554",
+    "time": "00:37:29",
+    "timestamp": "2026-11-28T17:37:29.554Z",
+    "timeMs": 1795887449554,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.200278,
+      "mar": 0.007589,
+      "pitch": 22.0976,
+      "yaw": 6.1731
+    }
+  },
+  {
+    "id": "#EVT-97223",
+    "time": "00:37:27",
+    "timestamp": "2026-11-28T17:37:27.223Z",
+    "timeMs": 1795887447223,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-91922",
+    "time": "00:37:21",
+    "timestamp": "2026-11-28T17:37:21.922Z",
+    "timeMs": 1795887441922,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.256149,
+      "mar": 1.048579
+    }
+  },
+  {
+    "id": "#EVT-90064",
+    "time": "00:37:20",
+    "timestamp": "2026-11-28T17:37:20.064Z",
+    "timeMs": 1795887440064,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.274355,
+      "mar": 0.507437
+    }
+  },
+  {
+    "id": "#EVT-86261",
+    "time": "00:37:16",
+    "timestamp": "2026-11-28T17:37:16.261Z",
+    "timeMs": 1795887436261,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.032769,
+      "mar": 0.01442
+    }
+  },
+  {
+    "id": "#EVT-81692",
+    "time": "00:37:11",
+    "timestamp": "2026-11-28T17:37:11.692Z",
+    "timeMs": 1795887431692,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.290512,
+      "mar": 0.021165,
+      "pitch": -4.2905,
+      "yaw": -26.0356
+    }
+  },
+  {
+    "id": "#EVT-37411",
+    "time": "00:36:27",
+    "timestamp": "2026-11-28T17:36:27.411Z",
+    "timeMs": 1795887387411,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.295376,
+      "mar": 0.212106,
+      "pitch": 4.2724,
+      "yaw": -22.3112
+    }
+  },
+  {
+    "id": "#EVT-34385",
+    "time": "00:36:24",
+    "timestamp": "2026-11-28T17:36:24.385Z",
+    "timeMs": 1795887384385,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.064662,
+      "mar": 0.008926
+    }
+  },
+  {
+    "id": "#EVT-33885",
+    "time": "00:36:23",
+    "timestamp": "2026-11-28T17:36:23.885Z",
+    "timeMs": 1795887383885,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.057859,
+      "mar": 0.010691,
+      "pitch": 28.7034,
+      "yaw": 10.2466
+    }
+  },
+  {
+    "id": "#EVT-30151",
+    "time": "00:36:20",
+    "timestamp": "2026-11-28T17:36:20.151Z",
+    "timeMs": 1795887380151,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.272864,
+      "mar": 0.077981,
+      "pitch": -16.0319,
+      "yaw": -36.8988
+    }
+  },
+  {
+    "id": "#EVT-28961",
+    "time": "00:36:18",
+    "timestamp": "2026-11-28T17:36:18.961Z",
+    "timeMs": 1795887378961,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-24912",
+    "time": "00:36:14",
+    "timestamp": "2026-11-28T17:36:14.912Z",
+    "timeMs": 1795887374912,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.166534,
+      "mar": 0.013716,
+      "pitch": 34.4502,
+      "yaw": 9.2433
+    }
+  },
+  {
+    "id": "#EVT-24179",
+    "time": "00:36:14",
+    "timestamp": "2026-11-28T17:36:14.179Z",
+    "timeMs": 1795887374179,
+    "driverId": "Duy Thiên",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-20657",
+    "time": "00:36:10",
+    "timestamp": "2026-11-28T17:36:10.657Z",
+    "timeMs": 1795887370657,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.244983,
+      "mar": 0.554331
+    }
+  },
+  {
+    "id": "#EVT-20408",
+    "time": "00:36:10",
+    "timestamp": "2026-11-28T17:36:10.408Z",
+    "timeMs": 1795887370408,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.320156,
+      "mar": 0.681585
+    }
+  },
+  {
+    "id": "#EVT-16875",
+    "time": "00:36:06",
+    "timestamp": "2026-11-28T17:36:06.875Z",
+    "timeMs": 1795887366875,
+    "driverId": "Duy Thiên",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.024205,
+      "mar": 0.003691
+    }
+  },
+  {
+    "id": "#EVT-11046",
+    "time": "00:36:01",
+    "timestamp": "2026-11-28T17:36:01.046Z",
+    "timeMs": 1795887361046,
+    "driverId": "Duy Thiên",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.404285,
+      "mar": 0.099977,
+      "pitch": 6.3961,
+      "yaw": -22.5513
+    }
+  },
+  {
+    "id": "#EVT-57543",
+    "time": "23:59:17",
+    "timestamp": "2026-11-28T16:59:17.543Z",
+    "timeMs": 1795885157543,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.392464,
+      "mar": 0.327674,
+      "pitch": 0.9432,
+      "yaw": -27.9767
+    }
+  },
+  {
+    "id": "#EVT-53985",
+    "time": "23:59:13",
+    "timestamp": "2026-11-28T16:59:13.985Z",
+    "timeMs": 1795885153985,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.388376,
+      "mar": 0.170119,
+      "pitch": -3.2565,
+      "yaw": -27.7908
+    }
+  },
+  {
+    "id": "#EVT-51437",
+    "time": "23:59:11",
+    "timestamp": "2026-11-28T16:59:11.437Z",
+    "timeMs": 1795885151437,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.639214,
+      "mar": 0.505822
+    }
+  },
+  {
+    "id": "#EVT-50319",
+    "time": "23:59:10",
+    "timestamp": "2026-11-28T16:59:10.319Z",
+    "timeMs": 1795885150319,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.410662,
+      "mar": 0.023469,
+      "pitch": -1.1678,
+      "yaw": -31.2601
+    }
+  },
+  {
+    "id": "#EVT-47675",
+    "time": "23:59:07",
+    "timestamp": "2026-11-28T16:59:07.675Z",
+    "timeMs": 1795885147675,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-44603",
+    "time": "23:59:04",
+    "timestamp": "2026-11-28T16:59:04.603Z",
+    "timeMs": 1795885144603,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.597154,
+      "mar": 0.055153
+    }
+  },
+  {
+    "id": "#EVT-41042",
+    "time": "23:59:01",
+    "timestamp": "2026-11-28T16:59:01.042Z",
+    "timeMs": 1795885141042,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.294851,
+      "mar": 0.149531
+    }
+  },
+  {
+    "id": "#EVT-37511",
+    "time": "23:58:57",
+    "timestamp": "2026-11-28T16:58:57.511Z",
+    "timeMs": 1795885137511,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.349186,
+      "mar": 0.282563
+    }
+  },
+  {
+    "id": "#EVT-33955",
+    "time": "23:58:53",
+    "timestamp": "2026-11-28T16:58:53.955Z",
+    "timeMs": 1795885133955,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.302639,
+      "mar": 0.136975
+    }
+  },
+  {
+    "id": "#EVT-30398",
+    "time": "23:58:50",
+    "timestamp": "2026-11-28T16:58:50.398Z",
+    "timeMs": 1795885130398,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.250216,
+      "mar": 0.056591
+    }
+  },
+  {
+    "id": "#EVT-26853",
+    "time": "23:58:46",
+    "timestamp": "2026-11-28T16:58:46.853Z",
+    "timeMs": 1795885126853,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.028503,
+      "mar": 0.008851
+    }
+  },
+  {
+    "id": "#EVT-23322",
+    "time": "23:58:43",
+    "timestamp": "2026-11-28T16:58:43.322Z",
+    "timeMs": 1795885123322,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.029316,
+      "mar": 0.010285
+    }
+  },
+  {
+    "id": "#EVT-18159",
+    "time": "23:58:38",
+    "timestamp": "2026-11-28T16:58:38.159Z",
+    "timeMs": 1795885118159,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.381987,
+      "mar": 0.006207,
+      "pitch": 18.303,
+      "yaw": -18.5113
+    }
+  },
+  {
+    "id": "#EVT-65890",
+    "time": "23:36:55",
+    "timestamp": "2026-11-28T16:36:55.890Z",
+    "timeMs": 1795883815890,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.379264,
+      "mar": 0.956981
+    }
+  },
+  {
+    "id": "#EVT-65630",
+    "time": "23:36:55",
+    "timestamp": "2026-11-28T16:36:55.630Z",
+    "timeMs": 1795883815630,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.380909,
+      "mar": 0.310582,
+      "pitch": 3.9961,
+      "yaw": -23.0086
+    }
+  },
+  {
+    "id": "#EVT-58732",
+    "time": "23:36:48",
+    "timestamp": "2026-11-28T16:36:48.732Z",
+    "timeMs": 1795883808732,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.251248,
+      "mar": 0.119265,
+      "pitch": 3.9185,
+      "yaw": 41.6557
+    }
+  },
+  {
+    "id": "#EVT-55067",
+    "time": "23:36:45",
+    "timestamp": "2026-11-28T16:36:45.067Z",
+    "timeMs": 1795883805067,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.289701,
+      "mar": 0.001558,
+      "pitch": 20.5259,
+      "yaw": 9.5004
+    }
+  },
+  {
+    "id": "#EVT-49474",
+    "time": "23:36:39",
+    "timestamp": "2026-11-28T16:36:39.474Z",
+    "timeMs": 1795883799474,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.207664,
+      "mar": 0.10544
+    }
+  },
+  {
+    "id": "#EVT-48720",
+    "time": "23:36:38",
+    "timestamp": "2026-11-28T16:36:38.720Z",
+    "timeMs": 1795883798720,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.229453,
+      "mar": 0.670035
+    }
+  },
+  {
+    "id": "#EVT-44173",
+    "time": "23:36:34",
+    "timestamp": "2026-11-28T16:36:34.173Z",
+    "timeMs": 1795883794173,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.260548,
+      "mar": 0.69373
+    }
+  },
+  {
+    "id": "#EVT-41914",
+    "time": "23:36:31",
+    "timestamp": "2026-11-28T16:36:31.914Z",
+    "timeMs": 1795883791914,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.032612,
+      "mar": 0.006641
+    }
+  },
+  {
+    "id": "#EVT-38264",
+    "time": "23:36:28",
+    "timestamp": "2026-11-28T16:36:28.264Z",
+    "timeMs": 1795883788264,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.105399,
+      "mar": 0.003141,
+      "pitch": 18.8898,
+      "yaw": 12.2265
+    }
+  },
+  {
+    "id": "#EVT-38006",
+    "time": "23:36:28",
+    "timestamp": "2026-11-28T16:36:28.006Z",
+    "timeMs": 1795883788006,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.158702,
+      "mar": 0.006536
+    }
+  },
+  {
+    "id": "#EVT-33610",
+    "time": "23:36:23",
+    "timestamp": "2026-11-28T16:36:23.610Z",
+    "timeMs": 1795883783610,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.301891,
+      "mar": 0.579401
+    }
+  },
+  {
+    "id": "#EVT-26983",
+    "time": "23:36:16",
+    "timestamp": "2026-11-28T16:36:16.983Z",
+    "timeMs": 1795883776983,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.282179,
+      "mar": 0.562858
+    }
+  },
+  {
+    "id": "#EVT-21683",
+    "time": "23:36:11",
+    "timestamp": "2026-11-28T16:36:11.683Z",
+    "timeMs": 1795883771683,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.423237,
+      "mar": 0.445452,
+      "pitch": -6.9934,
+      "yaw": -25.0023
+    }
+  },
+  {
+    "id": "#EVT-18051",
+    "time": "23:36:08",
+    "timestamp": "2026-11-28T16:36:08.051Z",
+    "timeMs": 1795883768051,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.349886,
+      "mar": 0.047898,
+      "pitch": -8.276,
+      "yaw": -27.3769
+    }
+  },
+  {
+    "id": "#EVT-14354",
+    "time": "23:36:04",
+    "timestamp": "2026-11-28T16:36:04.354Z",
+    "timeMs": 1795883764354,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.417657,
+      "mar": 0.099069,
+      "pitch": 2.5786,
+      "yaw": -22.0601
+    }
+  },
+  {
+    "id": "#EVT-12095",
+    "time": "23:36:02",
+    "timestamp": "2026-11-28T16:36:02.095Z",
+    "timeMs": 1795883762095,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.275308,
+      "mar": 0.501706
+    }
+  },
+  {
+    "id": "#EVT-10564",
+    "time": "23:36:00",
+    "timestamp": "2026-11-28T16:36:00.564Z",
+    "timeMs": 1795883760564,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.423665,
+      "mar": 0.281384
+    }
+  },
+  {
+    "id": "#EVT-96826",
+    "time": "23:35:56",
+    "timestamp": "2026-11-28T16:35:56.826Z",
+    "timeMs": 1795883756826,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.424129,
+      "mar": 0.090001
+    }
+  },
+  {
+    "id": "#EVT-93145",
+    "time": "23:35:53",
+    "timestamp": "2026-11-28T16:35:53.145Z",
+    "timeMs": 1795883753145,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.273093,
+      "mar": 0.525251
+    }
+  },
+  {
+    "id": "#EVT-92408",
+    "time": "23:35:52",
+    "timestamp": "2026-11-28T16:35:52.408Z",
+    "timeMs": 1795883752408,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.364876,
+      "mar": 0.868231
+    }
+  },
+  {
+    "id": "#EVT-89395",
+    "time": "23:35:49",
+    "timestamp": "2026-11-28T16:35:49.395Z",
+    "timeMs": 1795883749395,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.013363,
+      "mar": 0.014945
+    }
+  },
+  {
+    "id": "#EVT-83577",
+    "time": "23:35:43",
+    "timestamp": "2026-11-28T16:35:43.577Z",
+    "timeMs": 1795883743577,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.552848,
+      "mar": 0.100753,
+      "pitch": -5.8182,
+      "yaw": -36.6954
+    }
+  },
+  {
+    "id": "#EVT-79939",
+    "time": "23:35:39",
+    "timestamp": "2026-11-28T16:35:39.939Z",
+    "timeMs": 1795883739939,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.214954,
+      "mar": 0.01922,
+      "pitch": 36.3488,
+      "yaw": -4.6131
+    }
+  },
+  {
+    "id": "#EVT-76356",
+    "time": "23:35:36",
+    "timestamp": "2026-11-28T16:35:36.356Z",
+    "timeMs": 1795883736356,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    }
+  },
+  {
+    "id": "#EVT-72768",
+    "time": "23:35:32",
+    "timestamp": "2026-11-28T16:35:32.768Z",
+    "timeMs": 1795883732768,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.099024,
+      "mar": 0.004343,
+      "pitch": 15.3059,
+      "yaw": 25.1757
+    }
+  },
+  {
+    "id": "#EVT-68549",
+    "time": "23:35:28",
+    "timestamp": "2026-11-28T16:35:28.549Z",
+    "timeMs": 1795883728549,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "synced_to_aws": true,
+    "metrics": {
+      "ear": 0.49289,
+      "mar": 0.100273,
+      "pitch": -1.0756,
+      "yaw": -26.1191
+    }
+  },
+  {
+    "id": "#EVT-57247",
+    "time": "18:09:47",
+    "timestamp": "2026-11-28T11:09:47.247Z",
+    "timeMs": 1795864187247,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-52533",
+    "time": "18:09:42",
+    "timestamp": "2026-11-28T11:09:42.533Z",
+    "timeMs": 1795864182533,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-46938",
+    "time": "18:09:36",
+    "timestamp": "2026-11-28T11:09:36.938Z",
+    "timeMs": 1795864176938,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-40914",
+    "time": "18:09:30",
+    "timestamp": "2026-11-28T11:09:30.914Z",
+    "timeMs": 1795864170914,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-34903",
+    "time": "18:09:24",
+    "timestamp": "2026-11-28T11:09:24.903Z",
+    "timeMs": 1795864164903,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-28939",
+    "time": "18:09:18",
+    "timestamp": "2026-11-28T11:09:18.939Z",
+    "timeMs": 1795864158939,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-22921",
+    "time": "18:09:12",
+    "timestamp": "2026-11-28T11:09:12.921Z",
+    "timeMs": 1795864152921,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-16916",
+    "time": "18:09:06",
+    "timestamp": "2026-11-28T11:09:06.916Z",
+    "timeMs": 1795864146916,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-10909",
+    "time": "18:09:00",
+    "timestamp": "2026-11-28T11:09:00.909Z",
+    "timeMs": 1795864140909,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-94899",
+    "time": "18:08:54",
+    "timestamp": "2026-11-28T11:08:54.899Z",
+    "timeMs": 1795864134899,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-88914",
+    "time": "18:08:48",
+    "timestamp": "2026-11-28T11:08:48.914Z",
+    "timeMs": 1795864128914,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-82903",
+    "time": "18:08:42",
+    "timestamp": "2026-11-28T11:08:42.903Z",
+    "timeMs": 1795864122903,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-76906",
+    "time": "18:08:36",
+    "timestamp": "2026-11-28T11:08:36.906Z",
+    "timeMs": 1795864116906,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-70895",
+    "time": "18:08:30",
+    "timestamp": "2026-11-28T11:08:30.895Z",
+    "timeMs": 1795864110895,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-64926",
+    "time": "18:08:24",
+    "timestamp": "2026-11-28T11:08:24.926Z",
+    "timeMs": 1795864104926,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-58901",
+    "time": "18:08:18",
+    "timestamp": "2026-11-28T11:08:18.901Z",
+    "timeMs": 1795864098901,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-52918",
+    "time": "18:08:12",
+    "timestamp": "2026-11-28T11:08:12.918Z",
+    "timeMs": 1795864092918,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-46913",
+    "time": "18:08:06",
+    "timestamp": "2026-11-28T11:08:06.913Z",
+    "timeMs": 1795864086913,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-40916",
+    "time": "18:08:00",
+    "timestamp": "2026-11-28T11:08:00.916Z",
+    "timeMs": 1795864080916,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-34933",
+    "time": "18:07:54",
+    "timestamp": "2026-11-28T11:07:54.933Z",
+    "timeMs": 1795864074933,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-28927",
+    "time": "18:07:48",
+    "timestamp": "2026-11-28T11:07:48.927Z",
+    "timeMs": 1795864068927,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-22922",
+    "time": "18:07:42",
+    "timestamp": "2026-11-28T11:07:42.922Z",
+    "timeMs": 1795864062922,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-16935",
+    "time": "18:07:36",
+    "timestamp": "2026-11-28T11:07:36.935Z",
+    "timeMs": 1795864056935,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-10931",
+    "time": "18:07:30",
+    "timestamp": "2026-11-28T11:07:30.931Z",
+    "timeMs": 1795864050931,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-94938",
+    "time": "18:07:24",
+    "timestamp": "2026-11-28T11:07:24.938Z",
+    "timeMs": 1795864044938,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-88905",
+    "time": "18:07:18",
+    "timestamp": "2026-11-28T11:07:18.905Z",
+    "timeMs": 1795864038905,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-82942",
+    "time": "18:07:12",
+    "timestamp": "2026-11-28T11:07:12.942Z",
+    "timeMs": 1795864032942,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-76458",
+    "time": "18:07:06",
+    "timestamp": "2026-11-28T11:07:06.458Z",
+    "timeMs": 1795864026458,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-71457",
+    "time": "18:07:01",
+    "timestamp": "2026-11-28T11:07:01.457Z",
+    "timeMs": 1795864021457,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-66756",
+    "time": "18:06:56",
+    "timestamp": "2026-11-28T11:06:56.756Z",
+    "timeMs": 1795864016756,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-62060",
+    "time": "18:06:52",
+    "timestamp": "2026-11-28T11:06:52.060Z",
+    "timeMs": 1795864012060,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-57363",
+    "time": "18:06:47",
+    "timestamp": "2026-11-28T11:06:47.363Z",
+    "timeMs": 1795864007363,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-52737",
+    "time": "18:06:42",
+    "timestamp": "2026-11-28T11:06:42.737Z",
+    "timeMs": 1795864002737,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-46894",
+    "time": "18:06:36",
+    "timestamp": "2026-11-28T11:06:36.894Z",
+    "timeMs": 1795863996894,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.498763,
+      "mar": 0.044734,
+      "pitch": -0.9088,
+      "yaw": -33.424
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-22517",
+    "time": "17:54:12",
+    "timestamp": "2026-11-28T10:54:12.517Z",
+    "timeMs": 1795863252517,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.506733,
+      "mar": 0.008921,
+      "pitch": 3.3652,
+      "yaw": -25.2942
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-18994",
+    "time": "17:54:08",
+    "timestamp": "2026-11-28T10:54:08.994Z",
+    "timeMs": 1795863248994,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.636082,
+      "mar": 0.071957,
+      "pitch": -7.3656,
+      "yaw": -41.0845
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-18443",
+    "time": "17:54:08",
+    "timestamp": "2026-11-28T10:54:08.443Z",
+    "timeMs": 1795863248443,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-14990",
+    "time": "17:54:04",
+    "timestamp": "2026-11-28T10:54:04.990Z",
+    "timeMs": 1795863244990,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.312137,
+      "mar": 0.02755,
+      "pitch": -5.6782,
+      "yaw": -23.0237
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-11271",
+    "time": "17:54:01",
+    "timestamp": "2026-11-28T10:54:01.271Z",
+    "timeMs": 1795863241271,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.03648,
+      "mar": 0.020345
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-97690",
+    "time": "17:53:57",
+    "timestamp": "2026-11-28T10:53:57.690Z",
+    "timeMs": 1795863237690,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.10177,
+      "mar": 0.011867,
+      "pitch": 18.338,
+      "yaw": -19.1922
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-94609",
+    "time": "17:53:54",
+    "timestamp": "2026-11-28T10:53:54.609Z",
+    "timeMs": 1795863234609,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.54034,
+      "mar": 0.735947
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-92719",
+    "time": "17:53:52",
+    "timestamp": "2026-11-28T10:53:52.719Z",
+    "timeMs": 1795863232719,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.199427,
+      "mar": 0.082189,
+      "pitch": 4.2827,
+      "yaw": -22.3535
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-97221",
+    "time": "17:52:27",
+    "timestamp": "2026-11-28T10:52:27.221Z",
+    "timeMs": 1795863147221,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.323933,
+      "mar": 0.043569,
+      "pitch": 1.3537,
+      "yaw": -25.7698
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-92912",
+    "time": "17:52:22",
+    "timestamp": "2026-11-28T10:52:22.912Z",
+    "timeMs": 1795863142912,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.388264,
+      "mar": 0.027081,
+      "pitch": 5.7175,
+      "yaw": -28.582
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-92558",
+    "time": "17:52:22",
+    "timestamp": "2026-11-28T10:52:22.558Z",
+    "timeMs": 1795863142558,
+    "driverId": "phuong bo",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.221051,
+      "mar": 0.678225
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-89634",
+    "time": "17:52:19",
+    "timestamp": "2026-11-28T10:52:19.634Z",
+    "timeMs": 1795863139634,
+    "driverId": "phuong bo",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-84233",
+    "time": "17:52:14",
+    "timestamp": "2026-11-28T10:52:14.233Z",
+    "timeMs": 1795863134233,
+    "driverId": "phuong bo",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.355997,
+      "mar": 0.017376,
+      "pitch": 7.9351,
+      "yaw": -31.8269
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-20782",
+    "time": "17:22:40",
+    "timestamp": "2026-11-28T10:22:40.782Z",
+    "timeMs": 1795861360782,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.201754,
+      "mar": 0.032073
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-17309",
+    "time": "17:22:37",
+    "timestamp": "2026-11-28T10:22:37.309Z",
+    "timeMs": 1795861357309,
+    "driverId": "thinh bui",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.232859,
+      "mar": 0.054408,
+      "pitch": -23.8811,
+      "yaw": 14.8242
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-97510",
+    "time": "17:22:27",
+    "timestamp": "2026-11-28T10:22:27.510Z",
+    "timeMs": 1795861347510,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.107052,
+      "mar": 0.010819
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-94009",
+    "time": "17:22:24",
+    "timestamp": "2026-11-28T10:22:24.009Z",
+    "timeMs": 1795861344009,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.073456,
+      "mar": 0.070281
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-84911",
+    "time": "17:22:14",
+    "timestamp": "2026-11-28T10:22:14.911Z",
+    "timeMs": 1795861334911,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.070653,
+      "mar": 0.068466
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-81330",
+    "time": "17:22:11",
+    "timestamp": "2026-11-28T10:22:11.330Z",
+    "timeMs": 1795861331330,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.068861,
+      "mar": 0.067274
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-75098",
+    "time": "17:22:05",
+    "timestamp": "2026-11-28T10:22:05.098Z",
+    "timeMs": 1795861325098,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.171876,
+      "mar": 0.032429
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-72597",
+    "time": "17:22:02",
+    "timestamp": "2026-11-28T10:22:02.597Z",
+    "timeMs": 1795861322597,
+    "driverId": "thinh bui",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.213763,
+      "mar": 0.022976,
+      "pitch": -19.6942,
+      "yaw": 16.4244
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-69326",
+    "time": "17:21:59",
+    "timestamp": "2026-11-28T10:21:59.326Z",
+    "timeMs": 1795861319326,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.166023,
+      "mar": 0.034426
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-66697",
+    "time": "17:21:56",
+    "timestamp": "2026-11-28T10:21:56.697Z",
+    "timeMs": 1795861316697,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.189802,
+      "mar": 0.943176
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-56126",
+    "time": "17:21:46",
+    "timestamp": "2026-11-28T10:21:46.126Z",
+    "timeMs": 1795861306126,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.22679,
+      "mar": 0.882465
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-54595",
+    "time": "17:21:44",
+    "timestamp": "2026-11-28T10:21:44.595Z",
+    "timeMs": 1795861304595,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.114694,
+      "mar": 0.839962
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-50642",
+    "time": "17:21:40",
+    "timestamp": "2026-11-28T10:21:40.642Z",
+    "timeMs": 1795861300642,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.138742,
+      "mar": 0.054931
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-45705",
+    "time": "17:21:35",
+    "timestamp": "2026-11-28T10:21:35.705Z",
+    "timeMs": 1795861295705,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.120184,
+      "mar": 0.046512
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-38012",
+    "time": "17:21:28",
+    "timestamp": "2026-11-28T10:21:28.012Z",
+    "timeMs": 1795861288012,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.148684,
+      "mar": 0.007445
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-23537",
+    "time": "17:21:13",
+    "timestamp": "2026-11-28T10:21:13.537Z",
+    "timeMs": 1795861273537,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-18837",
+    "time": "17:21:08",
+    "timestamp": "2026-11-28T10:21:08.837Z",
+    "timeMs": 1795861268837,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-14054",
+    "time": "17:21:04",
+    "timestamp": "2026-11-28T10:21:04.054Z",
+    "timeMs": 1795861264054,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-99233",
+    "time": "17:20:59",
+    "timestamp": "2026-11-28T10:20:59.233Z",
+    "timeMs": 1795861259233,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-94337",
+    "time": "17:20:54",
+    "timestamp": "2026-11-28T10:20:54.337Z",
+    "timeMs": 1795861254337,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-89456",
+    "time": "17:20:49",
+    "timestamp": "2026-11-28T10:20:49.456Z",
+    "timeMs": 1795861249456,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-84830",
+    "time": "17:20:44",
+    "timestamp": "2026-11-28T10:20:44.830Z",
+    "timeMs": 1795861244830,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-80059",
+    "time": "17:20:40",
+    "timestamp": "2026-11-28T10:20:40.059Z",
+    "timeMs": 1795861240059,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-75256",
+    "time": "17:20:35",
+    "timestamp": "2026-11-28T10:20:35.256Z",
+    "timeMs": 1795861235256,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-70470",
+    "time": "17:20:30",
+    "timestamp": "2026-11-28T10:20:30.470Z",
+    "timeMs": 1795861230470,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-65513",
+    "time": "17:20:25",
+    "timestamp": "2026-11-28T10:20:25.513Z",
+    "timeMs": 1795861225513,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-61513",
+    "time": "17:20:21",
+    "timestamp": "2026-11-28T10:20:21.513Z",
+    "timeMs": 1795861221513,
+    "driverId": "thinh bui",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.152034,
+      "mar": 0.13084,
+      "pitch": 38.1356,
+      "yaw": -37.4099
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-60920",
+    "time": "17:20:20",
+    "timestamp": "2026-11-28T10:20:20.920Z",
+    "timeMs": 1795861220920,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.366317,
+      "mar": 0.836205
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-57931",
+    "time": "17:20:17",
+    "timestamp": "2026-11-28T10:20:17.931Z",
+    "timeMs": 1795861217931,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-53036",
+    "time": "17:20:13",
+    "timestamp": "2026-11-28T10:20:13.036Z",
+    "timeMs": 1795861213036,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-48518",
+    "time": "17:20:08",
+    "timestamp": "2026-11-28T10:20:08.518Z",
+    "timeMs": 1795861208518,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-43766",
+    "time": "17:20:03",
+    "timestamp": "2026-11-28T10:20:03.766Z",
+    "timeMs": 1795861203766,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-39035",
+    "time": "17:19:59",
+    "timestamp": "2026-11-28T10:19:59.035Z",
+    "timeMs": 1795861199035,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-34150",
+    "time": "17:19:54",
+    "timestamp": "2026-11-28T10:19:54.150Z",
+    "timeMs": 1795861194150,
+    "driverId": "thinh bui",
+    "category": "occluded",
+    "violationType": "Camera Occluded",
+    "severity": "Low",
+    "edgeIntervention": "Watchdog Clarity Check",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0,
+      "mar": 0
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-30230",
+    "time": "17:19:50",
+    "timestamp": "2026-11-28T10:19:50.230Z",
+    "timeMs": 1795861190230,
+    "driverId": "thinh bui",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.131866,
+      "mar": 0.268119,
+      "pitch": 39.7355,
+      "yaw": -24.3033
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-83300",
+    "time": "17:01:13",
+    "timestamp": "2026-11-28T10:01:13.300Z",
+    "timeMs": 1795860073300,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.220959,
+      "mar": 0.053674
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-79710",
+    "time": "17:01:09",
+    "timestamp": "2026-11-28T10:01:09.710Z",
+    "timeMs": 1795860069710,
+    "driverId": "thinh bui",
+    "category": "distraction",
+    "violationType": "Distraction",
+    "severity": "Medium",
+    "edgeIntervention": "ADAS Chime Warning (880Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.148665,
+      "mar": 0.140044,
+      "pitch": 2.3879,
+      "yaw": 34.0019
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-72179",
+    "time": "17:01:02",
+    "timestamp": "2026-11-28T10:01:02.179Z",
+    "timeMs": 1795860062179,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.121624,
+      "mar": 0.015824
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-68644",
+    "time": "17:00:58",
+    "timestamp": "2026-11-28T10:00:58.644Z",
+    "timeMs": 1795860058644,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.032788,
+      "mar": 0.025206
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-65014",
+    "time": "17:00:55",
+    "timestamp": "2026-11-28T10:00:55.014Z",
+    "timeMs": 1795860055014,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness",
+    "severity": "High",
+    "edgeIntervention": "Local Audio Alert (2800Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.025055,
+      "mar": 0.029805
+    },
+    "synced_to_aws": true
+  },
+  {
+    "id": "#EVT-59740",
+    "time": "17:00:49",
+    "timestamp": "2026-11-28T10:00:49.740Z",
+    "timeMs": 1795860049740,
+    "driverId": "thinh bui",
+    "category": "drowsiness",
+    "violationType": "Drowsiness (Yawning)",
+    "severity": "Medium",
+    "edgeIntervention": "Double Beep Alert (1100Hz)",
+    "cloudLatency": "15ms",
+    "timeframe": "24h",
+    "metrics": {
+      "ear": 0.318302,
+      "mar": 0.571355
+    },
+    "synced_to_aws": true
+  }
+]

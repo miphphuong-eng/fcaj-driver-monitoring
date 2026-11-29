@@ -1,0 +1,111 @@
+.watchdog-card {
+  background-color: #131c2e;
+  border: 1px solid #1e293d;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.watchdog-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.watchdog-card__title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.watchdog-card__icon {
+  color: #22d3ee;
+  flex-shrink: 0;
+}
+
+.watchdog-card__title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.watchdog-card__badge {
+  background-color: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #34d399;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+
+.watchdog-card__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.watchdog-card__metric {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.watchdog-card__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+}
+
+.watchdog-card__label {
+  color: #8b9bb4;
+}
+
+.watchdog-card__value {
+  color: #e2e8f0;
+  font-weight: 500;
+  text-align: right;
+}
+
+.watchdog-card__value--emerald {
+  color: #34d399;
+}
+
+.watchdog-card__value--cyan {
+  color: #22d3ee;
+}
+
+.watchdog-card__pill-emerald {
+  background-color: rgba(16, 185, 129, 0.14);
+  color: #34d399;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.watchdog-card__progress-track {
+  width: 100%;
+  height: 5px;
+  border-radius: 9999px;
+  background-color: #1f2b3e;
+  overflow: hidden;
+}
+
+.watchdog-card__progress-fill {
+  height: 100%;
+  border-radius: 9999px;
+}
+
+.watchdog-card__progress-fill--emerald {
+  background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+.watchdog-card__progress-fill--cyan {
+  background: linear-gradient(90deg, #06b6d4, #22d3ee);
+}

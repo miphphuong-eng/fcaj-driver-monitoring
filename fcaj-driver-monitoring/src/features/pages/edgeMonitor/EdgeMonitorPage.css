@@ -1,0 +1,40 @@
+.edge-monitor-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.edge-monitor-page__metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.edge-monitor-page__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(300px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.edge-monitor-page__right {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+@media (max-width: 1200px) {
+  .edge-monitor-page__metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .edge-monitor-page__body {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .edge-monitor-page__metrics {
+    grid-template-columns: 1fr;
+  }
+}

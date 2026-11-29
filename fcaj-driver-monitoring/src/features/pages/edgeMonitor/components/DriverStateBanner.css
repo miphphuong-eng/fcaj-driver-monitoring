@@ -1,0 +1,87 @@
+.driver-state-banner {
+  background-color: #131c2e;
+  border: 1px solid #1e293d;
+  border-radius: 14px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.driver-state-banner__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.driver-state-banner__caption {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #7b8ba3;
+}
+
+.driver-state-banner__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  background-color: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #34d399;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.driver-state-banner__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.9);
+  flex-shrink: 0;
+}
+
+.driver-state-banner__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #8b9bb4;
+}
+
+.driver-state-banner__meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.driver-state-banner__latency {
+  color: #22d3ee;
+  font-weight: 600;
+}
+
+.driver-state-banner__buzzer {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #34d399;
+  font-weight: 600;
+}
+
+.driver-state-banner__divider {
+  color: #2c3a50;
+}
+
+.driver-state-banner__model {
+  background-color: #0b121e;
+  border: 1px solid #243248;
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: #cbd5e1;
+}

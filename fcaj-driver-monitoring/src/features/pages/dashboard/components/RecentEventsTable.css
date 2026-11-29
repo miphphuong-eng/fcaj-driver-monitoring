@@ -1,0 +1,116 @@
+.events-table-card {
+  background-color: #131c2e;
+  border: 1px solid #1e293d;
+  border-radius: 16px;
+  padding: 22px 24px;
+}
+
+.events-table-card__title {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.events-table-card__wrapper {
+  overflow-x: auto;
+}
+
+.events-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.events-table thead th {
+  padding: 0 16px 12px 0;
+  border-bottom: 1px solid #1f2b3e;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #7b8ba3;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.events-table tbody tr {
+  border-bottom: 1px solid rgba(31, 43, 62, 0.7);
+  transition: background-color 0.15s ease;
+}
+
+.events-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.events-table tbody tr:hover {
+  background-color: rgba(30, 41, 59, 0.35);
+}
+
+.events-table tbody td {
+  padding: 14px 16px 14px 0;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.events-table__time {
+  color: #cbd5e1;
+  font-weight: 500;
+}
+
+.events-table__type {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #e2e8f0;
+}
+
+.events-table__icon--amber {
+  color: #f59e0b;
+}
+
+.events-table__icon--rose {
+  color: #ef4444;
+}
+
+.events-table__icon--sky {
+  color: #60a5fa;
+}
+
+.events-table__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 58px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.events-table__badge--high {
+  background-color: rgba(244, 63, 94, 0.15);
+  color: #fb7185;
+  border-color: rgba(244, 63, 94, 0.32);
+}
+
+.events-table__badge--medium {
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border-color: rgba(245, 158, 11, 0.32);
+}
+
+.events-table__badge--low {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border-color: rgba(16, 185, 129, 0.32);
+}
+
+.events-table__cloud {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #10b981;
+}

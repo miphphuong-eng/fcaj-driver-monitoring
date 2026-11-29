@@ -1,0 +1,123 @@
+.weekly-chart {
+  background-color: #131c2e;
+  border: 1px solid #1e293d;
+  border-radius: 16px;
+  padding: 22px 24px;
+}
+
+.weekly-chart__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.weekly-chart__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.weekly-chart__legend {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.weekly-chart__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.weekly-chart__legend-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.weekly-chart__legend-dot--cyan {
+  background-color: #00d2d3;
+}
+
+.weekly-chart__legend-dot--amber {
+  background-color: #f59e0b;
+}
+
+.weekly-chart__plot {
+  height: 176px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 20px;
+  border-bottom: 1px solid #1f2b3e;
+}
+
+.weekly-chart__group {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.weekly-chart__bars {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+}
+
+.weekly-chart__bar {
+  width: 24px;
+  border-radius: 5px 5px 0 0;
+  transition: filter 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.weekly-chart__bar:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+}
+
+.weekly-chart__bar--cyan {
+  background-color: #00cfd5;
+}
+
+.weekly-chart__bar--amber {
+  background-color: #f59e0b;
+}
+
+.weekly-chart__labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 20px 0;
+}
+
+.weekly-chart__day {
+  flex: 1;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  color: #7b8ba3;
+}
+
+@media (max-width: 640px) {
+  .weekly-chart__plot,
+  .weekly-chart__labels {
+    padding-left: 4px;
+    padding-right: 4px;
+    gap: 8px;
+  }
+
+  .weekly-chart__bar {
+    width: 14px;
+  }
+}

@@ -1,0 +1,75 @@
+.analytics-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.analytics-filter-bar__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.analytics-tab-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  padding: 7px 15px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #7b8ba3;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.analytics-tab-btn:hover {
+  color: #e2e8f0;
+  background-color: rgba(30, 41, 59, 0.45);
+}
+
+.analytics-tab-btn--active {
+  background-color: rgba(6, 182, 212, 0.14);
+  border-color: rgba(34, 211, 238, 0.48);
+  color: #22d3ee;
+}
+
+.analytics-range-toggle {
+  display: inline-flex;
+  align-items: center;
+  background-color: #11192a;
+  border: 1px solid #1e2a40;
+  border-radius: 9px;
+  padding: 4px 6px;
+  gap: 4px;
+}
+
+.analytics-range-btn {
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #64748b;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.analytics-range-btn:hover {
+  color: #cbd5e1;
+}
+
+.analytics-range-btn--active {
+  background-color: rgba(34, 211, 238, 0.14);
+  color: #e2e8f0;
+}
+
+.analytics-range-divider {
+  color: #2c3a50;
+  font-size: 12px;
+}

@@ -1,0 +1,181 @@
+.violation-trends-card {
+  background-color: #11192a;
+  border: 1px solid #1e2a40;
+  border-radius: 16px;
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.violation-trends-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.violation-trends-card__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.violation-trends-card__subtitle {
+  margin: 5px 0 0;
+  font-size: 12px;
+  color: #7b8ba3;
+}
+
+.violation-trends-card__legend {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.violation-trends-card__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-sq {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+}
+
+.legend-sq--cyan {
+  background-color: #00d2d3;
+}
+
+.legend-sq--amber {
+  background-color: #f59e0b;
+}
+
+.legend-sq--emerald {
+  background-color: #10b981;
+}
+
+/* Chart Area */
+.violation-trends-chart {
+  display: flex;
+  align-items: stretch;
+  gap: 14px;
+  height: 220px;
+}
+
+.violation-trends-chart__yaxis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-bottom: 26px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  color: #64748b;
+  text-align: right;
+  min-width: 18px;
+}
+
+.violation-trends-chart__plot-wrap {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.violation-trends-chart__grid {
+  position: absolute;
+  inset: 6px 0 26px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.violation-trends-chart__gridline {
+  width: 100%;
+  border-bottom: 1px solid rgba(30, 42, 64, 0.9);
+}
+
+.violation-trends-chart__bars-row {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 10px 0;
+}
+
+.violation-trends-chart__group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.violation-trends-chart__bars {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+}
+
+.trend-bar {
+  width: 14px;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s ease, filter 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.trend-bar:hover {
+  filter: brightness(1.18);
+  transform: translateY(-2px);
+}
+
+.trend-bar--cyan {
+  background-color: #00d2d3;
+}
+
+.trend-bar--amber {
+  background-color: #f59e0b;
+}
+
+.trend-bar--emerald {
+  background-color: #10b981;
+}
+
+.violation-trends-chart__group--peak .trend-bar--cyan {
+  box-shadow: 0 0 12px rgba(0, 210, 211, 0.45);
+}
+
+.violation-trends-chart__group--peak .trend-bar--amber {
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.45);
+}
+
+.violation-trends-chart__xlabel {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.violation-trends-chart__xlabel--peak {
+  color: #22d3ee;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .trend-bar {
+    width: 10px;
+  }
+}

@@ -1,0 +1,229 @@
+.audit-table-card {
+  background-color: #131c2e;
+  border: 1px solid #1e293d;
+  border-radius: 16px;
+  padding: 20px 24px;
+}
+
+.audit-table-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.audit-table-card__title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #f8fafc;
+}
+
+.audit-table-card__stream {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #10b981;
+}
+
+.audit-table-card__stream-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.9);
+}
+
+.audit-table-card__wrapper {
+  overflow-x: auto;
+}
+
+.audit-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.audit-table thead th {
+  padding: 0 16px 12px 0;
+  border-bottom: 1px solid #1f2b3e;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #7b8ba3;
+  white-space: nowrap;
+}
+
+.audit-table tbody tr {
+  border-bottom: 1px solid rgba(31, 43, 62, 0.72);
+  transition: background-color 0.15s ease;
+}
+
+.audit-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.audit-table tbody tr:hover {
+  background-color: rgba(30, 41, 59, 0.35);
+}
+
+.audit-table tbody td {
+  padding: 13px 16px 13px 0;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+.audit-table__empty {
+  text-align: center;
+  padding: 28px 12px !important;
+  color: #7b8ba3;
+}
+
+.audit-table__time {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.audit-table__id {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 600;
+  color: #22d3ee;
+}
+
+.audit-table__violation {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+.audit-table__icon--amber {
+  color: #f59e0b;
+}
+
+.audit-table__icon--rose {
+  color: #f43f5e;
+}
+
+.audit-table__icon--sky {
+  color: #60a5fa;
+}
+
+.audit-table__icon--cyan {
+  color: #22d3ee;
+}
+
+.audit-table__icon--slate {
+  color: #94a3b8;
+}
+
+.audit-table__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 58px;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.audit-table__badge--high {
+  background-color: rgba(244, 63, 94, 0.14);
+  color: #fb7185;
+  border-color: rgba(244, 63, 94, 0.35);
+}
+
+.audit-table__badge--medium {
+  background-color: rgba(245, 158, 11, 0.14);
+  color: #fbbf24;
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.audit-table__badge--low {
+  background-color: rgba(56, 189, 248, 0.14);
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.audit-table__intervention {
+  color: #cbd5e1;
+}
+
+.audit-table__cloud {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  color: #22d3ee;
+}
+
+/* Pagination */
+.audit-table-card__footer {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #1f2b3e;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.audit-table-card__summary {
+  font-size: 12.5px;
+  color: #7b8ba3;
+}
+
+.audit-table-card__summary strong {
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.audit-table-card__pagination {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.audit-page-btn {
+  min-width: 30px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: #94a3b8;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.audit-page-btn:hover:not(:disabled) {
+  background-color: #1c283d;
+  color: #ffffff;
+}
+
+.audit-page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.audit-page-btn--active {
+  background-color: rgba(6, 182, 212, 0.18);
+  border-color: rgba(34, 211, 238, 0.5);
+  color: #22d3ee;
+  font-weight: 600;
+}

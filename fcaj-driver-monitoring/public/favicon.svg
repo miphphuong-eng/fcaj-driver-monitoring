@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1b30" />
+      <stop offset="100%" stop-color="#070d18" />
+    </linearGradient>
+    <linearGradient id="carGrad" x1="10" y1="14" x2="54" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="32" y1="6" x2="32" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Tech Badge Background -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="#22d3ee" stroke-width="2.5" stroke-opacity="0.7" />
+
+  <!-- AI Radar Sensor Waves Above Roof -->
+  <path d="M23 14C25.5 11.8 28.6 10.6 32 10.6C35.4 10.6 38.5 11.8 41 14" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" opacity="0.85" />
+  <path d="M26.5 17.5C28.1 16.2 29.9 15.5 32 15.5C34.1 15.5 35.9 16.2 37.5 17.5" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" />
+
+  <!-- Car Body & Cabin -->
+  <path d="M16 32L20.5 22.5C21.6 20.3 23.8 19 26.2 19H37.8C40.2 19 42.4 20.3 43.5 22.5L48 32" stroke="url(#carGrad)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Side Mirrors -->
+  <path d="M15 30H12.5C11.7 30 11 30.7 11 31.5V32.5C11 33.3 11.7 34 12.5 34H15" fill="#22d3ee" />
+  <path d="M49 30H51.5C52.3 30 53 30.7 53 31.5V32.5C53 33.3 52.3 34 51.5 34H49" fill="#22d3ee" />
+
+  <!-- Main Front Bumper & Chassis -->
+  <rect x="13" y="31" width="38" height="14" rx="5" fill="#10233f" stroke="url(#carGrad)" stroke-width="2.8" />
+
+  <!-- Windshield Inner Frame -->
+  <path d="M20 31L23.2 24C23.8 22.8 25 22 26.4 22H37.6C39 22 40.2 22.8 40.8 24L44 31H20Z" fill="#22d3ee" fill-opacity="0.18" />
+
+  <!-- Glowing LED Headlights -->
+  <rect x="16.5" y="35.5" width="7.5" height="4" rx="2" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1" />
+  <rect x="40" y="35.5" width="7.5" height="4" rx="2" fill="#e0f2fe" stroke="#38bdf8" stroke-width="1" />
+
+  <!-- Front Sport Grille -->
+  <rect x="26.5" y="36.5" width="11" height="4.5" rx="2" fill="#081221" stroke="#38bdf8" stroke-width="1.6" />
+
+  <!-- Left & Right Tires -->
+  <rect x="15" y="45" width="7.5" height="6.5" rx="2.2" fill="#22d3ee" />
+  <rect x="41.5" y="45" width="7.5" height="6.5" rx="2.2" fill="#22d3ee" />
+</svg>

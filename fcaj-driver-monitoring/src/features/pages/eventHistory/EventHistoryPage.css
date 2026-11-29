@@ -1,0 +1,23 @@
+.event-history-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.event-history-page__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 1200px) {
+  .event-history-page__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .event-history-page__stats {
+    grid-template-columns: 1fr;
+  }
+}

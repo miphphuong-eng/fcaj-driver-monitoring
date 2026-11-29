@@ -1,0 +1,168 @@
+{
+  "drv_annguyen": {
+    "username": "drv_annguyen",
+    "fullName": "Nguyen Van An",
+    "email": "an.nguyen@fcaj.vn",
+    "password_hash": "388fc22c686505ce88b59e2a9b1deef93dc9b855580578ea704aa383d63ee1fd",
+    "avatarUrl": "",
+    "clientLabel": "Laptop Edge Client",
+    "createdAt": "2026-11-27T20:38:27.863868+00:00",
+    "valid_hashes": [
+      "388fc22c686505ce88b59e2a9b1deef93dc9b855580578ea704aa383d63ee1fd"
+    ]
+  },
+  "minhphuong": {
+    "username": "minhphuong",
+    "fullName": "Minh Phuong",
+    "email": "minhphuong@fcaj.vn",
+    "password_hash": "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414",
+    "avatarUrl": "",
+    "clientLabel": "Laptop Edge Client",
+    "createdAt": "2026-11-27T20:38:39.673648+00:00",
+    "valid_hashes": [
+      "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414"
+    ]
+  },
+  "Nguyễn Minh Phương": {
+    "username": "Nguyễn Minh Phương",
+    "fullName": "Nguyễn Minh Phương",
+    "email": "miphphuong@gmail.com",
+    "password_hash": "f922fdc3f520bd770e2307d6efd352ff18bc9a2f7a1479f2d3e0d1ed881d4e8e",
+    "avatarUrl": "",
+    "clientLabel": "Laptop Edge Client",
+    "createdAt": "2026-11-27T20:40:00.573610+00:00",
+    "valid_hashes": [
+      "f922fdc3f520bd770e2307d6efd352ff18bc9a2f7a1479f2d3e0d1ed881d4e8e"
+    ]
+  },
+  "Minh Quan": {
+    "username": "Minh Quan",
+    "fullName": "Minh Quan",
+    "email": "nguyenphuong@gmail.com",
+    "password_hash": "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414",
+    "avatarUrl": "",
+    "clientLabel": "Laptop Edge Client",
+    "createdAt": "2026-11-28T03:21:34.162417+00:00",
+    "valid_hashes": [
+      "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414"
+    ]
+  },
+  "thinh bui": {
+    "username": "thinh bui",
+    "fullName": "thinh bui",
+    "email": "thinh@gmail.com",
+    "password_hash": "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414",
+    "avatarUrl": "",
+    "clientLabel": "Laptop Edge Client",
+    "createdAt": "2026-11-28T09:43:09.825333+00:00",
+    "valid_hashes": [
+      "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414"
+    ]
+  },
+  "phuong bo": {
+    "username": "phuong bo",
+    "fullName": "phuong bo",
+    "email": "nguyenphuong28112005@gmail.com",
+    "password_hash": "a2d35f9db1a30c55082b6a9b98d89121b36f473debbf6d1d090ec7eec85b630b",
+    "avatarUrl": "",
+    "clientLabel": "Laptop Edge Client",
+    "createdAt": "2026-11-28T10:45:24.200091+00:00",
+    "valid_hashes": [
+      "a2d35f9db1a30c55082b6a9b98d89121b36f473debbf6d1d090ec7eec85b630b"
+    ]
+  },
+  "Duy Thiên": {
+    "username": "Duy Thiên",
+    "fullName": "Duy Thiên",
+    "email": "thiennndse180201@fpt.edu.vn",
+    "password_hash": "a5cac34dc28e72d0032197374e60f283295520fb17e2567450391ae08b26fd6c",
+    "avatarUrl": "",
+    "clientLabel": "Laptop Edge Client",
+    "createdAt": "2026-11-28T17:11:59.105514+00:00",
+    "valid_hashes": [
+      "a5cac34dc28e72d0032197374e60f283295520fb17e2567450391ae08b26fd6c"
+    ]
+  },
+  "DuyThien": {
+    "username": "DuyThien",
+    "fullName": "DuyThien",
+    "email": "mrthiennnd1303@gmail.com",
+    "password_hash": "15da17b9f24e6b5cb9405760eaca365031de3f8c15e3241d8a09d0c74d5c094c",
+    "avatarUrl": "",
+    "clientLabel": "AWS Cloud Edge Client",
+    "createdAt": "2026-11-29T12:30:00.000000+00:00",
+    "valid_hashes": [
+      "15da17b9f24e6b5cb9405760eaca365031de3f8c15e3241d8a09d0c74d5c094c"
+    ]
+  },
+  "Huy": {
+    "username": "Huy",
+    "fullName": "Huy",
+    "email": "tranquanghuy210205@gmail.com",
+    "password_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "avatarUrl": "",
+    "clientLabel": "AWS Cloud Edge Client",
+    "createdAt": "2026-11-29T12:40:00.000000+00:00",
+    "valid_hashes": [
+      "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414"
+    ]
+  },
+  "Nguyễn Thành Nhân": {
+    "username": "Nguyễn Thành Nhân",
+    "fullName": "Nguyễn Thành Nhân",
+    "email": "Ngthanhnhan130904@gmail.com",
+    "password_hash": "b8ff499e89ec5b24e76fcf0c31898968176d3b8d11e5318fb9ac6516cefec487",
+    "avatarUrl": "",
+    "clientLabel": "AWS Cloud Edge Client",
+    "createdAt": "2026-11-29T12:50:00.000000+00:00",
+    "valid_hashes": [
+      "b8ff499e89ec5b24e76fcf0c31898968176d3b8d11e5318fb9ac6516cefec487"
+    ]
+  },
+  "Ky": {
+    "username": "Ky",
+    "fullName": "Ky",
+    "email": "nguyenngocky@gmail.com",
+    "password_hash": "bbc32f09162044eb4f7e0ed01b8b3f1c06bae3c0ee535af17bbddbf84d4d8a44",
+    "avatarUrl": "",
+    "clientLabel": "AWS Cloud Edge Client",
+    "valid_hashes": [
+      "bbc32f09162044eb4f7e0ed01b8b3f1c06bae3c0ee535af17bbddbf84d4d8a44"
+    ]
+  },
+  "nguyenngocky778": {
+    "username": "nguyenngocky778",
+    "fullName": "nguyenngocky778",
+    "email": "nguyenngocky778@gmail.com",
+    "password_hash": "85dc4fb5f55eae274825f41843492b72fb13cb84d81f3174b0deaa0fa237b289",
+    "avatarUrl": "",
+    "clientLabel": "AWS Cloud Edge Client",
+    "valid_hashes": [
+      "dd130a849d7b29e5541b05d2f7f86a4acd4f1ec598c1c9438783f56bc4f0ff80",
+      "85dc4fb5f55eae274825f41843492b72fb13cb84d81f3174b0deaa0fa237b289"
+    ]
+  },
+  "ngocky": {
+    "username": "ngocky",
+    "fullName": "ngocky",
+    "email": "nguyenngocky49@gmail.com",
+    "password_hash": "85dc4fb5f55eae274825f41843492b72fb13cb84d81f3174b0deaa0fa237b289",
+    "avatarUrl": "",
+    "clientLabel": "AWS Cloud Edge Client",
+    "valid_hashes": [
+      "85dc4fb5f55eae274825f41843492b72fb13cb84d81f3174b0deaa0fa237b289"
+    ]
+  },
+  "NhanNTSE184486": {
+    "username": "NhanNTSE184486",
+    "fullName": "NhanNTSE184486",
+    "email": "NhanNTSE184486@fpt.edu.vn",
+    "password_hash": "388fc22c686505ce88b59e2a9b1deef93dc9b855580578ea704aa383d63ee1fd",
+    "avatarUrl": "",
+    "clientLabel": "AWS Cloud Edge Client",
+    "valid_hashes": [
+      "388fc22c686505ce88b59e2a9b1deef93dc9b855580578ea704aa383d63ee1fd"
+    ]
+  }
+}
